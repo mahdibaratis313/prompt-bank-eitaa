@@ -28,9 +28,12 @@ if(req.method=='OPTIONS')return new Response(null,{headers:H});
 try{const u=await auth(req.headers.get('X-Init')||'',env);if(!u)return J({error:'احراز هویت ناموفق'},401);
 const b=await req.json().catch(()=>({})),path=new URL(req.url).pathname,P=await perms(env,u.id),can=c=>P&&(P.includes('*')||P.includes(c));
 const WELCOME=env.WELCOME||'به «بانک پرامپت» خوش آمدید 🌟\nپرامپت‌های جدید و اطلاعیه‌ها را از اینجا دریافت می‌کنید.';
-const ensure=async(ok)=>{const k='sub:'+u.id,v=await env.KV.getWithMetadata(k),m=v.value?(v.metadata||{ok:0,w:0}):{ok:0,w:0},want=ok?1:m.ok;let w=m.w||0;if(want&&!w&&await send(env,u.id,WELCOME))w=1;if(!v.value||want!==m.ok||w!==m.w)await env.KV.put(k,v.value||JSON.stringify({n:u.first_name||''}),{metadata:{ok:want,w}})};
-if(path=='/login'){await ensure(!!u.allows_write_to_pm);return J({uid:u.id,admin:!!P,perms:P||[]})}
-if(path=='/allow'){await ensure(!!b.ok);return J({ok:true})}
+const ensure=async(act,ok)=>{const k='sub:'+u.id,v=await env.KV.getWithMetadata(k),m=v.value?(v.metadata||{}):{};let off=m.off||0,want=m.ok||0,w=m.w||0;
+if(act=='off'){off=1;want=0}else if(act=='on'){off=0;want=ok?1:0}else if(!off&&ok)want=1;
+if(want&&!w&&await send(env,u.id,WELCOME))w=1;
+if(!v.value||want!==(m.ok||0)||w!==(m.w||0)||off!==(m.off||0))await env.KV.put(k,v.value||JSON.stringify({n:u.first_name||''}),{metadata:{ok:want,w,off}})};
+if(path=='/login'){await ensure('login',!!u.allows_write_to_pm);return J({uid:u.id,admin:!!P,perms:P||[]})}
+if(path=='/allow'){await ensure(b.off?'off':'on',!!b.ok);return J({ok:true})}
 if(path=='/feedback'){const m=String(b.msg||'').slice(0,1000);if(!m)return J({error:'خالی'},400);const ok=await send(env,env.OWNER_ID,`📩 ${String(b.type||'').slice(0,20)}\nاز: ${u.first_name||''} (${u.id})\n${m}`);return ok?J({ok:true}):J({error:'ارسال نشد'},502)}
 if(path=='/stats'&&can('announcements')){let n=0,c;do{const l=await env.KV.list({prefix:'sub:',cursor:c});n+=l.keys.filter(k=>k.metadata?.ok).length;c=l.list_complete?null:l.cursor}while(c);return J({subscribers:n})}
 if(path=='/broadcast'&&can('announcements')){const t=String(b.text||'').slice(0,3500);if(!t)return J({error:'متن خالی'},400);const l=await env.KV.list({prefix:'sub:',limit:40,cursor:b.cursor||undefined});let sent=0,failed=0;
@@ -48,9 +51,15 @@ if(path=='/sugs'&&can('prompts')){const l=await env.KV.list({prefix:'sug:',limit
 if(path=='/sugdel'&&can('prompts')){const k=String(b.key||'');if(!k.startsWith('sug:'))return J({error:'نامعتبر'},400);const v=await env.KV.get(k);await env.KV.delete(k);if(v&&b.notify)await send(env,JSON.parse(v).uid,String(b.notify).slice(0,500));return J({ok:true})}
 if(path=='/ai'||path=='/tts'){const k=`rl:${u.id}:${new Date().toISOString().slice(0,10)}`,n=+(await env.KV.get(k)||0);
 if(n>=+(env.AI_LIMIT||20)&&!can('*'))return J({error:'سهمیه امروز شما تمام شد؛ فردا دوباره امتحان کنید.'},429);await env.KV.put(k,String(n+1),{expirationTtl:172800});
-const G='https://app.gateino.cloud/api/v1',hd={Authorization:'Bearer '+env.GATEINO_KEY,'Content-Type':'application/json'};
-if(path=='/tts'){const t=String(b.text||'').slice(0,600);if(!t)return J({error:'متن خالی'},400);const r=await fetch(G+'/audio/speech',{method:'POST',headers:hd,body:JSON.stringify({model:'gateino/neural-tts',input:t,voice:b.voice=='male'?'male':'female',speed:12})});return r.ok?new Response(r.body,{headers:{...H,'Content-Type':'audio/mpeg'}}):J({error:'سرویس صوت پاسخ نداد'},502)}
+const PR={gateino:{u:'https://app.gateino.cloud/api/v1',k:env.GATEINO_KEY,m:env.AI_MODEL||'openrouter/openai/gpt-4o-mini',tts:'gateino/neural-tts',v:['female','male']},gapgpt:{u:'https://api.gapgpt.ir/v1',k:env.GAPGPT_KEY,m:env.GAPGPT_MODEL||'gapgpt/deepseek-v4.1-flash',tts:'gpt-4o-mini-tts',v:['nova','onyx']}},
+order=String(env.AI_ORDER||'gateino,gapgpt').split(',').map(x=>x.trim()).filter(x=>PR[x]&&PR[x].k);
+if(!order.length)return J({error:'کلید هوش مصنوعی در Worker تنظیم نشده است'},503);
+let last='';
+if(path=='/tts'){const t=String(b.text||'').slice(0,600);if(!t)return J({error:'متن خالی'},400);
+for(const n of order){const p=PR[n];try{const r=await fetch(p.u+'/audio/speech',{method:'POST',headers:{Authorization:'Bearer '+p.k,'Content-Type':'application/json'},body:JSON.stringify({model:p.tts,input:t,voice:p.v[b.voice=='male'?1:0],...(n=='gateino'?{speed:12}:{})})});if(r.ok)return new Response(r.body,{headers:{...H,'Content-Type':'audio/mpeg'}});last=n+' '+r.status}catch(x){last=n+' network'}}
+return J({error:'سرویس صوت پاسخ نداد ('+last+')'},502)}
 const f=TOOLS[b.tool];if(!f)return J({error:'ابزار نامعتبر'},400);const i={};for(const q in b.input||{}){const v=b.input[q];i[q]=String(Array.isArray(v)?v.join('، '):v).slice(0,2000)}
-const[sy,us,mt]=f(i),r=await fetch(G+'/chat/completions',{method:'POST',headers:hd,body:JSON.stringify({model:env.AI_MODEL||'openrouter/openai/gpt-4o-mini',max_tokens:mt||600,messages:[{role:'system',content:sy},{role:'user',content:us}]})}),j=await r.json().catch(()=>({})),t=j.choices?.[0]?.message?.content?.trim();
-return t?J({text:t}):J({error:'پاسخی از هوش مصنوعی دریافت نشد'},502)}
+const[sy,us,mt]=f(i);
+for(const n of order){const p=PR[n];try{const r=await fetch(p.u+'/chat/completions',{method:'POST',headers:{Authorization:'Bearer '+p.k,'Content-Type':'application/json'},body:JSON.stringify({model:p.m,max_tokens:mt||600,messages:[{role:'system',content:sy},{role:'user',content:us}]})}),j=await r.json().catch(()=>({})),t=j.choices?.[0]?.message?.content?.trim();if(t)return J({text:t});last=`${n}: ${j.error?.message||j.error||r.status}`}catch(x){last=n+': network'}}
+return J({error:'پاسخی از هوش مصنوعی دریافت نشد — '+String(last).slice(0,140)},502)}
 return J({error:'not found'},404)}catch(e){return J({error:'خطای سرور',detail:String(e).slice(0,140)},500)}}}

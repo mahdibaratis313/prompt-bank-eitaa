@@ -1,1 +1,62 @@
-[{"id":"photo","name":"عکاسی","icon":"📷"},{"id":"design","name":"طراحی","icon":"🎨"},{"id":"illus","name":"تصویرسازی","icon":"🖌️"},{"id":"media","name":"تولید تصویر و ویدئو","icon":"🎬"},{"id":"ppt","name":"پاورپوینت","icon":"📊"},{"id":"pdf","name":"PDF","icon":"📄"},{"id":"html","name":"HTML","icon":"🌐"},{"id":"code","name":"برنامه‌نویسی","icon":"💻"},{"id":"research","name":"تحقیق","icon":"🔎"},{"id":"edu","name":"آموزش","icon":"🎓"},{"id":"content","name":"تولید محتوا","icon":"✍️"},{"id":"prod","name":"بهره‌وری","icon":"⚡"}]
+[
+ {
+  "id": "photo",
+  "name": "عکاسی",
+  "icon": "camera"
+ },
+ {
+  "id": "design",
+  "name": "طراحی",
+  "icon": "palette"
+ },
+ {
+  "id": "illus",
+  "name": "تصویرسازی",
+  "icon": "brush"
+ },
+ {
+  "id": "media",
+  "name": "تولید تصویر و ویدئو",
+  "icon": "film"
+ },
+ {
+  "id": "ppt",
+  "name": "پاورپوینت",
+  "icon": "slides"
+ },
+ {
+  "id": "pdf",
+  "name": "PDF",
+  "icon": "doc"
+ },
+ {
+  "id": "html",
+  "name": "HTML",
+  "icon": "globe"
+ },
+ {
+  "id": "code",
+  "name": "برنامه‌نویسی",
+  "icon": "code"
+ },
+ {
+  "id": "research",
+  "name": "تحقیق",
+  "icon": "search"
+ },
+ {
+  "id": "edu",
+  "name": "آموزش",
+  "icon": "book"
+ },
+ {
+  "id": "content",
+  "name": "تولید محتوا",
+  "icon": "pen"
+ },
+ {
+  "id": "prod",
+  "name": "بهره‌وری",
+  "icon": "bolt"
+ }
+]

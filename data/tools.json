@@ -2,7 +2,7 @@
  {
   "id": "hashtag",
   "title": "هشتگ‌ساز هوشمند",
-  "icon": "#️⃣",
+  "icon": "pen",
   "ai": "hashtag",
   "cat": "شبکه اجتماعی",
   "inputs": [
@@ -38,7 +38,7 @@
  {
   "id": "caption",
   "title": "کپشن‌نویس",
-  "icon": "✍️",
+  "icon": "pen",
   "ai": "caption",
   "cat": "شبکه اجتماعی",
   "inputs": [
@@ -73,7 +73,7 @@
  {
   "id": "improve",
   "title": "بهبود پرامپت",
-  "icon": "🪄",
+  "icon": "spark",
   "ai": "improve",
   "cat": "هوش مصنوعی",
   "inputs": [
@@ -102,7 +102,7 @@
  {
   "id": "translate",
   "title": "مترجم",
-  "icon": "🌐",
+  "icon": "globe",
   "ai": "translate",
   "cat": "متن",
   "inputs": [
@@ -124,7 +124,7 @@
  {
   "id": "summarize",
   "title": "خلاصه‌ساز",
-  "icon": "📝",
+  "icon": "doc",
   "ai": "summarize",
   "cat": "متن",
   "inputs": [
@@ -146,7 +146,7 @@
  {
   "id": "rewrite",
   "title": "بازنویسی و ویرایش",
-  "icon": "🔁",
+  "icon": "pen",
   "ai": "rewrite",
   "cat": "متن",
   "inputs": [
@@ -168,7 +168,7 @@
  {
   "id": "titles",
   "title": "ایده عنوان",
-  "icon": "💡",
+  "icon": "bolt",
   "ai": "titles",
   "cat": "تولید محتوا",
   "inputs": [
@@ -197,7 +197,7 @@
  {
   "id": "tts",
   "title": "تبدیل متن به گفتار",
-  "icon": "🔊",
+  "icon": "film",
   "ai": "tts",
   "cat": "صوت",
   "inputs": [
@@ -219,7 +219,7 @@
  {
   "id": "email",
   "title": "نامه و ایمیل رسمی",
-  "icon": "✉️",
+  "icon": "doc",
   "ai": "email",
   "cat": "کار و اداری",
   "inputs": [
@@ -253,7 +253,7 @@
  {
   "id": "reply",
   "title": "پاسخ به مشتری و کامنت",
-  "icon": "💬",
+  "icon": "user",
   "ai": "reply",
   "cat": "کسب‌وکار",
   "inputs": [
@@ -275,7 +275,7 @@
  {
   "id": "bio",
   "title": "بیو پروفایل",
-  "icon": "🪪",
+  "icon": "user",
   "ai": "bio",
   "cat": "برندسازی",
   "inputs": [

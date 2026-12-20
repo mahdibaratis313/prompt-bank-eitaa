@@ -61,7 +61,9 @@
     "def": "#0f9d8a"
    }
   ],
-  "images": [],
+  "images": [
+   "img/c-57467687.svg"
+  ],
   "date": "2026-12-20",
   "num": 57467687
  },
@@ -99,7 +101,9 @@
     "def": 8
    }
   ],
-  "images": [],
+  "images": [
+   "img/c-38120945.svg"
+  ],
   "date": "2026-12-20",
   "num": 38120945
  },
@@ -156,7 +160,9 @@
     "def": true
    }
   ],
-  "images": [],
+  "images": [
+   "img/c-62915408.svg"
+  ],
   "date": "2026-12-20",
   "num": 62915408
  },
@@ -206,7 +212,9 @@
     "def": true
    }
   ],
-  "images": [],
+  "images": [
+   "img/c-19473826.svg"
+  ],
   "date": "2026-12-20",
   "num": 19473826
  },
@@ -258,7 +266,9 @@
     "def": "سینمایی"
    }
   ],
-  "images": [],
+  "images": [
+   "img/c-84026153.svg"
+  ],
   "date": "2026-12-20",
   "num": 84026153
  },
@@ -300,7 +310,9 @@
     "req": true
    }
   ],
-  "images": [],
+  "images": [
+   "img/c-45718392.svg"
+  ],
   "date": "2026-12-20",
   "num": 45718392
  },
@@ -365,7 +377,9 @@
     "def": "--ar 4:5"
    }
   ],
-  "images": [],
+  "images": [
+   "img/c-70358214.svg"
+  ],
   "date": "2026-12-20",
   "num": 70358214
  },
@@ -399,8 +413,702 @@
     "def": 60
    }
   ],
-  "images": [],
+  "images": [
+   "img/c-26849071.svg"
+  ],
   "date": "2026-12-20",
   "num": 26849071
+ },
+ {
+  "id": "n70717355",
+  "num": 70717355,
+  "title": "عکس محصول فروشگاهی",
+  "cat": "photo",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "عکس محصول فروشگاهی؛ فرم را پر کنید و کپی کنید.",
+  "text": "Professional product photo of {{product}} on {{bg}} background, soft studio lighting, {{angle}} angle, sharp focus, commercial catalog look",
+  "form": [
+   {
+    "k": "product",
+    "label": "محصول (انگلیسی)",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "bg",
+    "label": "پس‌زمینه",
+    "type": "select",
+    "opts": "white seamless,marble,wooden table,soft gradient",
+    "def": "white seamless"
+   },
+   {
+    "k": "angle",
+    "label": "زاویه",
+    "type": "select",
+    "opts": "front,45-degree,top-down",
+    "def": "front"
+   }
+  ],
+  "images": [
+   "img/c-70717355.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": false
+ },
+ {
+  "id": "n85131377",
+  "num": 85131377,
+  "title": "عکس غذا حرفه‌ای",
+  "cat": "photo",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "عکس غذا حرفه‌ای؛ فرم را پر کنید و کپی کنید.",
+  "text": "Food photography of {{dish}}, {{light}}, shallow depth of field, rising steam, rustic styling, 85mm lens, appetizing colors",
+  "form": [
+   {
+    "k": "dish",
+    "label": "غذا (انگلیسی)",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "light",
+    "label": "نور",
+    "type": "select",
+    "opts": "natural window light,warm evening light,dark moody light",
+    "def": "natural window light"
+   }
+  ],
+  "images": [
+   "img/c-85131377.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": false
+ },
+ {
+  "id": "n72498494",
+  "num": 72498494,
+  "title": "لوگوی مینیمال",
+  "cat": "design",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "لوگوی مینیمال؛ فرم را پر کنید و کپی کنید.",
+  "text": "Minimal vector logo for {{brand}}, {{style}} style, main color {{color}}, flat design, centered, white background",
+  "form": [
+   {
+    "k": "brand",
+    "label": "نام برند",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "style",
+    "label": "سبک",
+    "type": "select",
+    "opts": "geometric,lettermark,line-art,badge",
+    "def": "geometric"
+   },
+   {
+    "k": "color",
+    "label": "رنگ اصلی",
+    "type": "color"
+   }
+  ],
+  "images": [
+   "img/c-72498494.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": true
+ },
+ {
+  "id": "n70643907",
+  "num": 70643907,
+  "title": "پوستر رویداد",
+  "cat": "design",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "پوستر رویداد؛ فرم را پر کنید و کپی کنید.",
+  "text": "Poster design for {{event}}, {{style}} style, strong typography hierarchy, main color {{color}}, space for date and venue, print ready",
+  "form": [
+   {
+    "k": "event",
+    "label": "رویداد",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "style",
+    "label": "سبک",
+    "type": "select",
+    "opts": "modern,retro,minimal,bold",
+    "def": "modern"
+   },
+   {
+    "k": "color",
+    "label": "رنگ",
+    "type": "color"
+   }
+  ],
+  "images": [
+   "img/c-70643907.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": false
+ },
+ {
+  "id": "n78161301",
+  "num": 78161301,
+  "title": "شخصیت کارتونی",
+  "cat": "illus",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "شخصیت کارتونی؛ فرم را پر کنید و کپی کنید.",
+  "text": "Cartoon character of {{who}}, {{style}} illustration style, expressive face, full body, clean outlines, plain background",
+  "form": [
+   {
+    "k": "who",
+    "label": "شخصیت",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "style",
+    "label": "سبک",
+    "type": "select",
+    "opts": "flat vector,3D Pixar-like,watercolor,anime",
+    "def": "flat vector"
+   }
+  ],
+  "images": [
+   "img/c-78161301.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": false
+ },
+ {
+  "id": "n88837457",
+  "num": 88837457,
+  "title": "ویدیوی تبلیغاتی کوتاه",
+  "cat": "media",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "ویدیوی تبلیغاتی کوتاه؛ فرم را پر کنید و کپی کنید.",
+  "text": "Create a {{sec}}-second ad video concept for {{product}}: hook in first 2 seconds, 3 shots with camera movement, voiceover line, call to action. Output a shot list and an English prompt per shot.",
+  "form": [
+   {
+    "k": "product",
+    "label": "محصول",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "sec",
+    "label": "مدت (ثانیه)",
+    "type": "range",
+    "opts": "10,60,5",
+    "def": 15
+   }
+  ],
+  "images": [
+   "img/c-88837457.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": false
+ },
+ {
+  "id": "n35488219",
+  "num": 35488219,
+  "title": "پیچ‌دک استارتاپ",
+  "cat": "ppt",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "پیچ‌دک استارتاپ؛ فرم را پر کنید و کپی کنید.",
+  "text": "Build a {{n}}-slide pitch deck for {{idea}}: problem, solution, market, product, business model, traction, competition, team, ask. Max 4 short lines per slide plus speaker notes. Deliver as a PPTX file.",
+  "form": [
+   {
+    "k": "idea",
+    "label": "ایده",
+    "type": "long",
+    "req": true
+   },
+   {
+    "k": "n",
+    "label": "تعداد اسلاید",
+    "type": "range",
+    "opts": "8,15,1",
+    "def": 10
+   }
+  ],
+  "images": [
+   "img/c-35488219.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": false
+ },
+ {
+  "id": "n34784691",
+  "num": 34784691,
+  "title": "رزومه حرفه‌ای PDF",
+  "cat": "pdf",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "رزومه حرفه‌ای PDF؛ فرم را پر کنید و کپی کنید.",
+  "text": "یک رزومه {{style}} برای «{{job}}» بنویس. اطلاعات من: {{info}}. بخش‌ها: خلاصه، مهارت‌ها، تجربه، تحصیلات. خروجی را به‌صورت فایل PDF راست‌به‌چپ تحویل بده.",
+  "form": [
+   {
+    "k": "job",
+    "label": "عنوان شغلی",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "style",
+    "label": "سبک",
+    "type": "select",
+    "opts": "مدرن,رسمی,خلاق",
+    "def": "مدرن"
+   },
+   {
+    "k": "info",
+    "label": "اطلاعات شما",
+    "type": "long",
+    "req": true
+   }
+  ],
+  "images": [
+   "img/c-34784691.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": true
+ },
+ {
+  "id": "n78707214",
+  "num": 78707214,
+  "title": "صفحه فرود HTML",
+  "cat": "html",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "صفحه فرود HTML؛ فرم را پر کنید و کپی کنید.",
+  "text": "یک صفحه فرود تک‌فایلی HTML برای «{{biz}}» بساز: راست‌به‌چپ، فونت Vazirmatn، رنگ اصلی {{color}}، بخش‌های هدر، مزایا، نظرات، سؤالات متداول و دکمه تماس. واکنش‌گرا و بدون وابستگی خارجی.",
+  "form": [
+   {
+    "k": "biz",
+    "label": "کسب‌وکار",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "color",
+    "label": "رنگ اصلی",
+    "type": "color"
+   }
+  ],
+  "images": [
+   "img/c-78707214.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": false
+ },
+ {
+  "id": "n73855860",
+  "num": 73855860,
+  "title": "نوشتن تست برای کد",
+  "cat": "code",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "نوشتن تست برای کد؛ فرم را پر کنید و کپی کنید.",
+  "text": "Write {{fw}} tests for the code below. Cover normal cases, edge cases and error handling. Explain what each test checks.\n{{code}}",
+  "form": [
+   {
+    "k": "fw",
+    "label": "فریمورک",
+    "type": "select",
+    "opts": "pytest,Jest,JUnit,PHPUnit",
+    "def": "pytest"
+   },
+   {
+    "k": "code",
+    "label": "کد",
+    "type": "long",
+    "req": true
+   }
+  ],
+  "images": [
+   "img/c-73855860.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": false
+ },
+ {
+  "id": "n94541427",
+  "num": 94541427,
+  "title": "تبدیل کد به زبان دیگر",
+  "cat": "code",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "تبدیل کد به زبان دیگر؛ فرم را پر کنید و کپی کنید.",
+  "text": "Convert this code from {{from}} to {{to}}. Keep behavior identical, use idiomatic style, and list any differences.\n{{code}}",
+  "form": [
+   {
+    "k": "from",
+    "label": "از",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "to",
+    "label": "به",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "code",
+    "label": "کد",
+    "type": "long",
+    "req": true
+   }
+  ],
+  "images": [
+   "img/c-94541427.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": false
+ },
+ {
+  "id": "n92404159",
+  "num": 92404159,
+  "title": "مقایسه تحقیقاتی در جدول",
+  "cat": "research",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "مقایسه تحقیقاتی در جدول؛ فرم را پر کنید و کپی کنید.",
+  "text": "موضوع «{{a}}» را با «{{b}}» بر اساس معیارهای {{criteria}} مقایسه کن. خروجی: جدول مقایسه، نقاط قوت و ضعف هر کدام و توصیه نهایی برای {{who}}.",
+  "form": [
+   {
+    "k": "a",
+    "label": "مورد اول",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "b",
+    "label": "مورد دوم",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "criteria",
+    "label": "معیارها",
+    "type": "text"
+   },
+   {
+    "k": "who",
+    "label": "مناسب برای",
+    "type": "text"
+   }
+  ],
+  "images": [
+   "img/c-92404159.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": false
+ },
+ {
+  "id": "n34987809",
+  "num": 34987809,
+  "title": "خلاصه مقاله علمی",
+  "cat": "research",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "خلاصه مقاله علمی؛ فرم را پر کنید و کپی کنید.",
+  "text": "متن مقاله زیر را خلاصه کن: هدف، روش، یافته‌های اصلی، محدودیت‌ها و کاربرد عملی. سطح توضیح: {{level}}.\n{{text}}",
+  "form": [
+   {
+    "k": "level",
+    "label": "سطح",
+    "type": "select",
+    "opts": "ساده,دانشجویی,تخصصی",
+    "def": "ساده"
+   },
+   {
+    "k": "text",
+    "label": "متن مقاله",
+    "type": "long",
+    "req": true
+   }
+  ],
+  "images": [
+   "img/c-34987809.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": true
+ },
+ {
+  "id": "n22633036",
+  "num": 22633036,
+  "title": "برنامه درسی چندهفته‌ای",
+  "cat": "edu",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "برنامه درسی چندهفته‌ای؛ فرم را پر کنید و کپی کنید.",
+  "text": "یک برنامه یادگیری {{weeks}} هفته‌ای برای «{{skill}}» برای سطح {{level}} بساز. هر هفته: هدف، تمرین، منبع پیشنهادی و معیار پیشرفت. روزانه حدود {{min}} دقیقه.",
+  "form": [
+   {
+    "k": "skill",
+    "label": "مهارت",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "level",
+    "label": "سطح",
+    "type": "select",
+    "opts": "مبتدی,متوسط,پیشرفته",
+    "def": "مبتدی"
+   },
+   {
+    "k": "weeks",
+    "label": "هفته",
+    "type": "range",
+    "opts": "2,12,1",
+    "def": 4
+   },
+   {
+    "k": "min",
+    "label": "دقیقه در روز",
+    "type": "range",
+    "opts": "15,180,15",
+    "def": 45
+   }
+  ],
+  "images": [
+   "img/c-22633036.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": false
+ },
+ {
+  "id": "n69940718",
+  "num": 69940718,
+  "title": "آزمون چندگزینه‌ای",
+  "cat": "edu",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "آزمون چندگزینه‌ای؛ فرم را پر کنید و کپی کنید.",
+  "text": "از موضوع «{{topic}}» {{n}} سؤال چهارگزینه‌ای با سطح {{level}} بساز. پاسخ صحیح و توضیح کوتاه هر پاسخ را جدا در پایان بنویس.",
+  "form": [
+   {
+    "k": "topic",
+    "label": "موضوع",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "n",
+    "label": "تعداد سؤال",
+    "type": "range",
+    "opts": "5,30,1",
+    "def": 10
+   },
+   {
+    "k": "level",
+    "label": "سطح",
+    "type": "select",
+    "opts": "آسان,متوسط,سخت",
+    "def": "آسان"
+   }
+  ],
+  "images": [
+   "img/c-69940718.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": false
+ },
+ {
+  "id": "n50721828",
+  "num": 50721828,
+  "title": "اسکریپت پادکست",
+  "cat": "content",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "اسکریپت پادکست؛ فرم را پر کنید و کپی کنید.",
+  "text": "اسکریپت یک اپیزود {{min}} دقیقه‌ای پادکست درباره «{{topic}}» بنویس: جمله شروع جذاب، سه بخش با گذار، یک داستان کوتاه، جمع‌بندی و دعوت به اقدام. لحن: {{tone}}.",
+  "form": [
+   {
+    "k": "topic",
+    "label": "موضوع",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "min",
+    "label": "مدت (دقیقه)",
+    "type": "range",
+    "opts": "3,30,1",
+    "def": 8
+   },
+   {
+    "k": "tone",
+    "label": "لحن",
+    "type": "select",
+    "opts": "صمیمی,جدی,طنز",
+    "def": "صمیمی"
+   }
+  ],
+  "images": [
+   "img/c-50721828.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": false
+ },
+ {
+  "id": "n29031420",
+  "num": 29031420,
+  "title": "پست لینکدین حرفه‌ای",
+  "cat": "content",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "پست لینکدین حرفه‌ای؛ فرم را پر کنید و کپی کنید.",
+  "text": "یک پست لینکدین درباره «{{topic}}» بنویس: خط اول قلاب، داستان کوتاه شخصی، سه نکته عملی و سؤال پایانی برای کامنت. حداکثر {{n}} کلمه.",
+  "form": [
+   {
+    "k": "topic",
+    "label": "موضوع",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "n",
+    "label": "کلمه",
+    "type": "range",
+    "opts": "80,300,10",
+    "def": 150
+   }
+  ],
+  "images": [
+   "img/c-29031420.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": false
+ },
+ {
+  "id": "n22169593",
+  "num": 22169593,
+  "title": "تحلیل SWOT",
+  "cat": "prod",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "تحلیل SWOT؛ فرم را پر کنید و کپی کنید.",
+  "text": "برای «{{subject}}» تحلیل SWOT بنویس. هر بخش حداقل ۴ مورد مشخص و مرتبط داشته باشد، سپس سه اقدام اولویت‌دار پیشنهاد بده. زمینه: {{ctx}}",
+  "form": [
+   {
+    "k": "subject",
+    "label": "موضوع",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "ctx",
+    "label": "توضیح زمینه",
+    "type": "long"
+   }
+  ],
+  "images": [
+   "img/c-22169593.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": true
+ },
+ {
+  "id": "n82302218",
+  "num": 82302218,
+  "title": "برنامه هفتگی هدف‌محور",
+  "cat": "prod",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "برنامه هفتگی هدف‌محور؛ فرم را پر کنید و کپی کنید.",
+  "text": "هدف اصلی من «{{goal}}» است و هر روز {{h}} ساعت وقت دارم. برنامه هفتگی با تقسیم روزانه، مرور پایان هفته و شاخص پیشرفت بساز. محدودیت‌ها: {{limits}}",
+  "form": [
+   {
+    "k": "goal",
+    "label": "هدف",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "h",
+    "label": "ساعت در روز",
+    "type": "range",
+    "opts": "1,10,0.5",
+    "def": 3
+   },
+   {
+    "k": "limits",
+    "label": "محدودیت‌ها",
+    "type": "long"
+   }
+  ],
+  "images": [
+   "img/c-82302218.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": false
+ },
+ {
+  "id": "n95154811",
+  "num": 95154811,
+  "title": "ایمیل فروش سرد",
+  "cat": "content",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "ایمیل فروش سرد؛ فرم را پر کنید و کپی کنید.",
+  "text": "یک ایمیل فروش اول برای «{{product}}» به «{{who}}» بنویس: موضوع جذاب، سه جمله ارزش‌پیشنهادی، یک شاهد اعتماد و درخواست کوچک. لحن {{tone}} و کوتاه.",
+  "form": [
+   {
+    "k": "product",
+    "label": "محصول",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "who",
+    "label": "مخاطب",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "tone",
+    "label": "لحن",
+    "type": "select",
+    "opts": "محترمانه,صمیمی,مستقیم",
+    "def": "محترمانه"
+   }
+  ],
+  "images": [
+   "img/c-95154811.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": false
  }
 ]

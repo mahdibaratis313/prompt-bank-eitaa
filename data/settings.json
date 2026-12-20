@@ -2,7 +2,7 @@
  "title": "بانک پرامپت",
  "ownerId": "12944175",
  "contactUrl": "https://eitaa.com/ermia313",
- "apiUrl": "",
+ "apiUrl": "https://prompt-bank-api.mahdibarati-s313.workers.dev",
  "repo": "mahdibaratis313/prompt-bank-eitaa",
  "botUsername": "bank_propmt_app",
  "linkParam": "startapp"

@@ -1,0 +1,56 @@
+const enc=new TextEncoder();
+const hm=async(k,m)=>new Uint8Array(await crypto.subtle.sign('HMAC',await crypto.subtle.importKey('raw',k,{name:'HMAC',hash:'SHA-256'},false,['sign']),enc.encode(m)));
+async function auth(init,env){const p=new URLSearchParams(init),h=p.get('hash');if(!h)return null;p.delete('hash');
+const s=[...p.entries()].sort((a,b)=>a[0]<b[0]?-1:1).map(([k,v])=>k+'='+v).join('\n');
+const c=[...await hm(await hm(enc.encode('WebAppData'),env.EITAA_TOKEN),s)].map(x=>x.toString(16).padStart(2,'0')).join('');
+if(c!==h||Date.now()/1000-(+p.get('auth_date')||0)>86400)return null;try{return JSON.parse(p.get('user'))}catch{return null}}
+const b64=s=>{let o='';enc.encode(s).forEach(c=>o+=String.fromCharCode(c));return btoa(o)};
+const gh=(env,path,method,body)=>fetch(`https://api.github.com/repos/${env.REPO}/contents/${path}`+(method=='GET'?`?ref=${env.BRANCH||'main'}`:''),{method,headers:{Authorization:'Bearer '+env.GITHUB_TOKEN,Accept:'application/vnd.github+json','User-Agent':'pb-worker'},body:body&&JSON.stringify(body)});
+const send=async(env,id,text)=>{try{const r=await fetch(env.EITAA_SEND_URL||'https://eitaayar.ir/api/app/sendMessage',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token:env.EITAA_TOKEN,chat_id:+id,text})});return(await r.json()).ok===true}catch{return false}};
+async function perms(env,id){if(String(id)==String(env.OWNER_ID))return['*'];try{const r=await gh(env,'data/admins.json','GET'),j=await r.json(),a=JSON.parse(decodeURIComponent(escape(atob(j.content.replace(/\n/g,''))))).find(x=>String(x.id)==String(id));return a?String(a.perms||'').split(',').map(s=>s.trim()):null}catch{return null}}
+const TOOLS={
+hashtag:i=>[`تو متخصص بازاریابی شبکه‌های اجتماعی فارسی‌زبان هستی. فقط فهرست هشتگ‌ها را بنویس: هر هشتگ در یک خط، بدون شماره و توضیح. قوانین: دقیقاً مرتبط با موضوع باشند؛ ترکیبی از هشتگ‌های پرجست‌وجو، تخصصی و بلند؛ فاصله را با _ بنویس؛ هیچ پسوند ثابت و تکراری (مثل «ایران») اضافه نکن؛ تکراری و اسپمی ننویس.`,`موضوع: ${i.topic}\nپلتفرم: ${i.platform}\nتعداد: ${i.count}\nزبان: ${i.lang}`],
+caption:i=>[`تو کپی‌رایتر حرفه‌ای فارسی هستی. فقط متن کپشن را بنویس، روان و بدون کلیشه، با ایموجی به‌اندازه.`,`موضوع: ${i.topic}\nلحن: ${i.tone}\nطول تقریبی: ${i.len} کلمه\nدعوت به اقدام: ${i.cta}`],
+improve:i=>[`تو مهندس پرامپت هستی. پرامپت کاربر را به یک پرامپت حرفه‌ای، دقیق و ساخت‌یافته (نقش، هدف، زمینه، قالب خروجی، محدودیت‌ها) تبدیل کن. فقط پرامپت نهایی را بنویس.`,`پرامپت خام: ${i.text}\nمخصوص: ${i.target}\nزبان خروجی: ${i.lang}`],
+translate:i=>[`تو مترجم حرفه‌ای هستی. فقط ترجمه روان و طبیعی را بنویس.`,`جهت: ${i.dir}\nمتن:\n${i.text}`],
+summarize:i=>[`تو خلاصه‌نویس دقیق هستی. به فارسی روان و فقط بر اساس متن خلاصه کن.`,`قالب: ${i.style}\nمتن:\n${i.text}`],
+rewrite:i=>[`تو ویراستار فارسی هستی. متن را با حفظ معنا بازنویسی کن. فقط متن نهایی را بنویس.`,`لحن: ${i.tone}\nمتن:\n${i.text}`],
+lab:i=>[`تو متخصص رنگ‌بندی تصویر هستی. فقط یک شیء JSON معتبر برگردان، بدون هیچ توضیح. کلیدها: brightness(0-200، خنثی 100)، contrast(0-200، 100)، saturate(0-300، 100)، hue(0-360، 0)، blur(0-10، 0)، grayscale(0-100، 0)، sepia(0-100، 0). فقط کلیدهای لازم.`,`حالت دلخواه: ${i.look}`,120],
+email:i=>[`تو دبیر حرفه‌ای هستی. یک نامه یا ایمیل فارسی مؤدبانه و روشن بنویس: موضوع، متن و امضا.`,`نوع: ${i.kind}\nگیرنده: ${i.to}\nمطلب: ${i.body}\nلحن: ${i.tone}`,700],
+reply:i=>[`تو مسئول ارتباط با مشتری هستی. یک پاسخ کوتاه، محترمانه و مفید به فارسی بنویس.`,`پیام دریافتی: ${i.msg}\nهدف پاسخ: ${i.goal}`,300],
+bio:i=>[`تو متخصص برندسازی شخصی هستی. ۵ گزینه بیو کوتاه (حداکثر ۱۵۰ نویسه) بنویس، هر کدام در یک خط.`,`حرفه یا موضوع: ${i.what}\nپلتفرم: ${i.platform}\nلحن: ${i.tone}`,300],
+titles:i=>[`تو متخصص تولید محتوا هستی. فقط فهرست عنوان‌ها را بنویس، هر کدام در یک خط، جذاب و غیرتکراری.`,`موضوع: ${i.topic}\nنوع: ${i.kind}\nتعداد: ${i.count}`]};
+const COLS=['prompts','categories','ads','tools','admins','settings'];
+export default{async fetch(req,env){
+const H={'Access-Control-Allow-Origin':env.ORIGIN||'https://mahdibaratis313.github.io','Access-Control-Allow-Headers':'Content-Type,X-Init','Access-Control-Allow-Methods':'POST,OPTIONS',Vary:'Origin'};
+const J=(o,s=200)=>new Response(JSON.stringify(o),{status:s,headers:{...H,'Content-Type':'application/json'}});
+if(req.method=='OPTIONS')return new Response(null,{headers:H});
+try{const u=await auth(req.headers.get('X-Init')||'',env);if(!u)return J({error:'احراز هویت ناموفق'},401);
+const b=await req.json().catch(()=>({})),path=new URL(req.url).pathname,P=await perms(env,u.id),can=c=>P&&(P.includes('*')||P.includes(c));
+const WELCOME=env.WELCOME||'به «بانک پرامپت» خوش آمدید 🌟\nپرامپت‌های جدید و اطلاعیه‌ها را از اینجا دریافت می‌کنید.';
+const ensure=async(ok)=>{const k='sub:'+u.id,v=await env.KV.getWithMetadata(k),m=v.value?(v.metadata||{ok:0,w:0}):{ok:0,w:0},want=ok?1:m.ok;let w=m.w||0;if(want&&!w&&await send(env,u.id,WELCOME))w=1;if(!v.value||want!==m.ok||w!==m.w)await env.KV.put(k,v.value||JSON.stringify({n:u.first_name||''}),{metadata:{ok:want,w}})};
+if(path=='/login'){await ensure(!!u.allows_write_to_pm);return J({uid:u.id,admin:!!P,perms:P||[]})}
+if(path=='/allow'){await ensure(!!b.ok);return J({ok:true})}
+if(path=='/feedback'){const m=String(b.msg||'').slice(0,1000);if(!m)return J({error:'خالی'},400);const ok=await send(env,env.OWNER_ID,`📩 ${String(b.type||'').slice(0,20)}\nاز: ${u.first_name||''} (${u.id})\n${m}`);return ok?J({ok:true}):J({error:'ارسال نشد'},502)}
+if(path=='/stats'&&can('announcements')){let n=0,c;do{const l=await env.KV.list({prefix:'sub:',cursor:c});n+=l.keys.filter(k=>k.metadata?.ok).length;c=l.list_complete?null:l.cursor}while(c);return J({subscribers:n})}
+if(path=='/broadcast'&&can('announcements')){const t=String(b.text||'').slice(0,3500);if(!t)return J({error:'متن خالی'},400);const l=await env.KV.list({prefix:'sub:',limit:40,cursor:b.cursor||undefined});let sent=0,failed=0;
+for(const k of l.keys){if(!k.metadata?.ok)continue;(await send(env,k.name.slice(4),t))?sent++:failed++}return J({sent,failed,cursor:l.list_complete?'':l.cursor})}
+if(path=='/save'){if(!COLS.includes(b.name)||!can(b.name))return J({error:'دسترسی ندارید'},403);const s=JSON.stringify(b.data,null,1);if(s.length>900000)return J({error:'حجم زیاد'},413);
+if(b.name=='admins'&&!can('*'))return J({error:'فقط مالک'},403);const f='data/'+b.name+'.json',g=await gh(env,f,'GET'),sha=g.ok?(await g.json()).sha:undefined;
+const r=await gh(env,f,'PUT',{message:`admin(${u.id}): ${b.name}`,content:b64(s),sha,branch:env.BRANCH||'main'});return r.ok?J({ok:true}):J({error:'GitHub '+r.status},502)}
+if(path=='/upload'){if(!can('prompts')&&!can('ads'))return J({error:'دسترسی ندارید'},403);const d=String(b.data||'');if(!d||d.length>900000)return J({error:'تصویر نامعتبر یا بزرگ'},413);
+const f='img/'+Date.now().toString(36)+'.jpg',r=await gh(env,f,'PUT',{message:`admin(${u.id}): image`,content:d,branch:env.BRANCH||'main'});return r.ok?J({url:f}):J({error:'GitHub '+r.status},502)}
+if(path=='/submit'){const k=`sg:${u.id}:${new Date().toISOString().slice(0,10)}`,n=+(await env.KV.get(k)||0);if(n>=5)return J({error:'سقف ثبت امروز تمام شد'},429);
+const t=String(b.title||'').trim().slice(0,100),x=String(b.text||'').trim().slice(0,4000);if(t.length<3||x.length<10)return J({error:'عنوان یا متن خیلی کوتاه است'},400);
+const d={title:t,text:x,desc:String(b.desc||'').slice(0,300),cat:String(b.cat||'').slice(0,40),tool:String(b.tool||'').slice(0,40),uid:u.id,name:u.first_name||'',at:Date.now()};
+await env.KV.put(k,String(n+1),{expirationTtl:172800});await env.KV.put(`sug:${d.at}_${u.id}`,JSON.stringify(d),{metadata:{t}});await send(env,env.OWNER_ID,`📥 پرامپت پیشنهادی جدید\n${t}\nاز: ${d.name}`);return J({ok:true})}
+if(path=='/sugs'&&can('prompts')){const l=await env.KV.list({prefix:'sug:',limit:30}),o=[];for(const k of l.keys){const v=await env.KV.get(k.name);if(v)o.push({key:k.name,...JSON.parse(v)})}return J({items:o})}
+if(path=='/sugdel'&&can('prompts')){const k=String(b.key||'');if(!k.startsWith('sug:'))return J({error:'نامعتبر'},400);const v=await env.KV.get(k);await env.KV.delete(k);if(v&&b.notify)await send(env,JSON.parse(v).uid,String(b.notify).slice(0,500));return J({ok:true})}
+if(path=='/ai'||path=='/tts'){const k=`rl:${u.id}:${new Date().toISOString().slice(0,10)}`,n=+(await env.KV.get(k)||0);
+if(n>=+(env.AI_LIMIT||20)&&!can('*'))return J({error:'سهمیه امروز شما تمام شد؛ فردا دوباره امتحان کنید.'},429);await env.KV.put(k,String(n+1),{expirationTtl:172800});
+const G='https://app.gateino.cloud/api/v1',hd={Authorization:'Bearer '+env.GATEINO_KEY,'Content-Type':'application/json'};
+if(path=='/tts'){const t=String(b.text||'').slice(0,600);if(!t)return J({error:'متن خالی'},400);const r=await fetch(G+'/audio/speech',{method:'POST',headers:hd,body:JSON.stringify({model:'gateino/neural-tts',input:t,voice:b.voice=='male'?'male':'female',speed:12})});return r.ok?new Response(r.body,{headers:{...H,'Content-Type':'audio/mpeg'}}):J({error:'سرویس صوت پاسخ نداد'},502)}
+const f=TOOLS[b.tool];if(!f)return J({error:'ابزار نامعتبر'},400);const i={};for(const q in b.input||{}){const v=b.input[q];i[q]=String(Array.isArray(v)?v.join('، '):v).slice(0,2000)}
+const[sy,us,mt]=f(i),r=await fetch(G+'/chat/completions',{method:'POST',headers:hd,body:JSON.stringify({model:env.AI_MODEL||'openrouter/openai/gpt-4o-mini',max_tokens:mt||600,messages:[{role:'system',content:sy},{role:'user',content:us}]})}),j=await r.json().catch(()=>({})),t=j.choices?.[0]?.message?.content?.trim();
+return t?J({text:t}):J({error:'پاسخی از هوش مصنوعی دریافت نشد'},502)}
+return J({error:'not found'},404)}catch(e){return J({error:'خطای سرور',detail:String(e).slice(0,140)},500)}}}

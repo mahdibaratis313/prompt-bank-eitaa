@@ -58,5 +58,10 @@
   "id": "prod",
   "name": "بهره‌وری",
   "icon": "bolt"
+ },
+ {
+  "id": "audio",
+  "name": "صدا و موسیقی",
+  "icon": "mic"
  }
 ]

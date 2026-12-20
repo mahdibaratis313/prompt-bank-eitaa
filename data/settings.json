@@ -5,5 +5,6 @@
  "apiUrl": "https://prompt-bank-api.mahdibarati-s313.workers.dev",
  "repo": "mahdibaratis313/prompt-bank-eitaa",
  "botUsername": "bank_propmt_app",
- "linkParam": "startapp"
+ "linkParam": "startapp",
+ "tourVersion": "2"
 }

@@ -1110,5 +1110,475 @@
   ],
   "date": "2026-12-20",
   "featured": false
+ },
+ {
+  "id": "n48911953",
+  "num": 48911953,
+  "title": "پرتره شغلی (هدشات)",
+  "cat": "photo",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "پرتره شغلی (هدشات)؛ فرم را پر کنید و کپی کنید.",
+  "text": "Professional corporate headshot of {{who}}, {{light}} lighting, neutral {{bg}} background, confident natural smile, 85mm, sharp eyes, subtle retouch",
+  "form": [
+   {
+    "k": "who",
+    "label": "توصیف فرد (انگلیسی)",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "light",
+    "label": "نور",
+    "type": "select",
+    "opts": "soft studio,window light,rim light",
+    "def": "soft studio"
+   },
+   {
+    "k": "bg",
+    "label": "پس‌زمینه",
+    "type": "select",
+    "opts": "gray,navy,white,blurred office",
+    "def": "gray"
+   }
+  ],
+  "images": [
+   "img/c-48911953.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n21213982",
+  "num": 21213982,
+  "title": "عکس املاک و فضای داخلی",
+  "cat": "photo",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "عکس املاک و فضای داخلی؛ فرم را پر کنید و کپی کنید.",
+  "text": "Interior real-estate photo of a {{room}}, {{style}} style, wide-angle 16mm, bright natural light, straight verticals, staged, magazine quality",
+  "form": [
+   {
+    "k": "room",
+    "label": "اتاق",
+    "type": "select",
+    "opts": "living room,kitchen,bedroom,bathroom",
+    "def": "living room"
+   },
+   {
+    "k": "style",
+    "label": "سبک",
+    "type": "select",
+    "opts": "modern,scandinavian,classic,industrial",
+    "def": "modern"
+   }
+  ],
+  "images": [
+   "img/c-21213982.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n12291982",
+  "num": 12291982,
+  "title": "عکاسی مد (ادیتوریال)",
+  "cat": "photo",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "عکاسی مد (ادیتوریال)؛ فرم را پر کنید و کپی کنید.",
+  "text": "Fashion editorial photo, {{outfit}}, {{location}}, dramatic {{light}}, medium format look, film grain, magazine cover composition",
+  "form": [
+   {
+    "k": "outfit",
+    "label": "لباس (انگلیسی)",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "location",
+    "label": "مکان",
+    "type": "text"
+   },
+   {
+    "k": "light",
+    "label": "نور",
+    "type": "select",
+    "opts": "golden hour,hard flash,overcast",
+    "def": "golden hour"
+   }
+  ],
+  "images": [
+   "img/c-12291982.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n89460549",
+  "num": 89460549,
+  "title": "طراحی بسته‌بندی محصول",
+  "cat": "design",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "طراحی بسته‌بندی محصول؛ فرم را پر کنید و کپی کنید.",
+  "text": "Product packaging design for {{product}}, {{style}} style, main color {{color}}, front and side view mockup, clean typography, shelf-ready",
+  "form": [
+   {
+    "k": "product",
+    "label": "محصول",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "style",
+    "label": "سبک",
+    "type": "select",
+    "opts": "premium minimal,playful,eco-friendly,luxury",
+    "def": "premium minimal"
+   },
+   {
+    "k": "color",
+    "label": "رنگ",
+    "type": "color"
+   }
+  ],
+  "images": [
+   "img/c-89460549.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n51170471",
+  "num": 51170471,
+  "title": "ماکاپ کارت ویزیت",
+  "cat": "design",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "ماکاپ کارت ویزیت؛ فرم را پر کنید و کپی کنید.",
+  "text": "Business card mockup for {{name}}, {{job}}, {{style}} layout, color {{color}}, front and back, on a textured desk, soft shadows",
+  "form": [
+   {
+    "k": "name",
+    "label": "نام",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "job",
+    "label": "شغل",
+    "type": "text"
+   },
+   {
+    "k": "style",
+    "label": "چیدمان",
+    "type": "select",
+    "opts": "minimal,corporate,creative",
+    "def": "minimal"
+   },
+   {
+    "k": "color",
+    "label": "رنگ",
+    "type": "color"
+   }
+  ],
+  "images": [
+   "img/c-51170471.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n66874414",
+  "num": 66874414,
+  "title": "پک آیکون یکدست",
+  "cat": "illus",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "پک آیکون یکدست؛ فرم را پر کنید و کپی کنید.",
+  "text": "Set of {{n}} consistent {{style}} icons for {{topic}}, same stroke width and corner radius, limited palette, white background, grid layout",
+  "form": [
+   {
+    "k": "topic",
+    "label": "موضوع",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "n",
+    "label": "تعداد",
+    "type": "range",
+    "opts": "6,24,2",
+    "def": 12
+   },
+   {
+    "k": "style",
+    "label": "سبک",
+    "type": "select",
+    "opts": "line,flat,glyph,3D",
+    "def": "line"
+   }
+  ],
+  "images": [
+   "img/c-66874414.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n60893350",
+  "num": 60893350,
+  "title": "تصویرسازی کتاب کودک",
+  "cat": "illus",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "تصویرسازی کتاب کودک؛ فرم را پر کنید و کپی کنید.",
+  "text": "Children book illustration: {{scene}}, {{style}}, warm friendly colors, soft textures, simple shapes, whimsical details",
+  "form": [
+   {
+    "k": "scene",
+    "label": "صحنه (انگلیسی)",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "style",
+    "label": "سبک",
+    "type": "select",
+    "opts": "watercolor,paper cut,crayon,gouache",
+    "def": "watercolor"
+   }
+  ],
+  "images": [
+   "img/c-60893350.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n81147208",
+  "num": 81147208,
+  "title": "انیمیشن لوگو کوتاه",
+  "cat": "media",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "انیمیشن لوگو کوتاه؛ فرم را پر کنید و کپی کنید.",
+  "text": "Create a {{sec}}-second logo reveal animation for {{brand}}: {{mood}} mood, smooth motion, ends on a clean still frame. Provide storyboard and an English video prompt.",
+  "form": [
+   {
+    "k": "brand",
+    "label": "برند",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "sec",
+    "label": "مدت",
+    "type": "range",
+    "opts": "3,10,1",
+    "def": 5
+   },
+   {
+    "k": "mood",
+    "label": "حال‌وهوا",
+    "type": "select",
+    "opts": "elegant,energetic,techy",
+    "def": "elegant"
+   }
+  ],
+  "images": [
+   "img/c-81147208.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n58060663",
+  "num": 58060663,
+  "title": "ویدیوی آموزشی قدم‌به‌قدم",
+  "cat": "media",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "ویدیوی آموزشی قدم‌به‌قدم؛ فرم را پر کنید و کپی کنید.",
+  "text": "Script and shot list for a {{min}}-minute how-to video about {{topic}}: hook, steps with on-screen text, B-roll ideas, outro with call to action.",
+  "form": [
+   {
+    "k": "topic",
+    "label": "موضوع",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "min",
+    "label": "دقیقه",
+    "type": "range",
+    "opts": "1,10,1",
+    "def": 3
+   }
+  ],
+  "images": [
+   "img/c-58060663.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n27488964",
+  "num": 27488964,
+  "title": "تریلر سینمایی",
+  "cat": "media",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "تریلر سینمایی؛ فرم را پر کنید و کپی کنید.",
+  "text": "Cinematic trailer concept for {{story}}: logline, 6 shots with lens and movement, sound design cues, title card. Give an English prompt for each shot.",
+  "form": [
+   {
+    "k": "story",
+    "label": "داستان",
+    "type": "long",
+    "req": true
+   }
+  ],
+  "images": [
+   "img/c-27488964.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n35769422",
+  "num": 35769422,
+  "title": "متن گوینده تبلیغ رادیویی",
+  "cat": "audio",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "متن گوینده تبلیغ رادیویی؛ فرم را پر کنید و کپی کنید.",
+  "text": "متن یک تبلیغ رادیویی {{sec}} ثانیه‌ای برای «{{product}}» بنویس با لحن {{tone}}: جمله جذاب شروع، مزیت اصلی، شعار پایانی. زمان‌بندی خواندن را هم بنویس.",
+  "form": [
+   {
+    "k": "product",
+    "label": "محصول",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "sec",
+    "label": "مدت",
+    "type": "range",
+    "opts": "15,60,5",
+    "def": 30
+   },
+   {
+    "k": "tone",
+    "label": "لحن",
+    "type": "select",
+    "opts": "شاد,جدی,احساسی",
+    "def": "شاد"
+   }
+  ],
+  "images": [
+   "img/c-35769422.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n45887396",
+  "num": 45887396,
+  "title": "ساخت آهنگ (Suno/Udio)",
+  "cat": "audio",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "ساخت آهنگ (Suno/Udio)؛ فرم را پر کنید و کپی کنید.",
+  "text": "Song prompt: genre {{genre}}, mood {{mood}}, tempo {{bpm}} BPM, vocals {{voc}}, theme: {{theme}}. Write lyrics with verse, chorus, bridge and a style tag line.",
+  "form": [
+   {
+    "k": "genre",
+    "label": "ژانر",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "mood",
+    "label": "حال‌وهوا",
+    "type": "text"
+   },
+   {
+    "k": "bpm",
+    "label": "BPM",
+    "type": "range",
+    "opts": "60,180,5",
+    "def": 100
+   },
+   {
+    "k": "voc",
+    "label": "خواننده",
+    "type": "select",
+    "opts": "female,male,instrumental",
+    "def": "female"
+   },
+   {
+    "k": "theme",
+    "label": "موضوع",
+    "type": "text",
+    "req": true
+   }
+  ],
+  "images": [
+   "img/c-45887396.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n69669655",
+  "num": 69669655,
+  "title": "موسیقی پس‌زمینه و افکت",
+  "cat": "audio",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "موسیقی پس‌زمینه و افکت؛ فرم را پر کنید و کپی کنید.",
+  "text": "Describe {{kind}} for {{use}}: instruments, tempo, mood arc over {{sec}} seconds, loopable, no vocals. Output an English prompt for an audio model.",
+  "form": [
+   {
+    "k": "kind",
+    "label": "نوع",
+    "type": "select",
+    "opts": "background music,sound effect,ambient",
+    "def": "background music"
+   },
+   {
+    "k": "use",
+    "label": "کاربرد",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "sec",
+    "label": "مدت",
+    "type": "range",
+    "opts": "10,120,5",
+    "def": 30
+   }
+  ],
+  "images": [
+   "img/c-69669655.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
  }
 ]

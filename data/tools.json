@@ -1,0 +1,304 @@
+[
+ {
+  "id": "hashtag",
+  "title": "هشتگ‌ساز هوشمند",
+  "icon": "#️⃣",
+  "ai": "hashtag",
+  "cat": "شبکه اجتماعی",
+  "inputs": [
+   {
+    "k": "topic",
+    "label": "موضوع پست",
+    "type": "long",
+    "req": true
+   },
+   {
+    "k": "platform",
+    "label": "پلتفرم",
+    "type": "select",
+    "opts": "اینستاگرام,ایتا,توییتر/X,لینکدین",
+    "def": "اینستاگرام"
+   },
+   {
+    "k": "count",
+    "label": "تعداد هشتگ",
+    "type": "range",
+    "opts": "5,30,1",
+    "def": 15
+   },
+   {
+    "k": "lang",
+    "label": "زبان",
+    "type": "select",
+    "opts": "فارسی,دوزبانه (فارسی و انگلیسی)",
+    "def": "فارسی"
+   }
+  ]
+ },
+ {
+  "id": "caption",
+  "title": "کپشن‌نویس",
+  "icon": "✍️",
+  "ai": "caption",
+  "cat": "شبکه اجتماعی",
+  "inputs": [
+   {
+    "k": "topic",
+    "label": "درباره چیست؟",
+    "type": "long",
+    "req": true
+   },
+   {
+    "k": "tone",
+    "label": "لحن",
+    "type": "select",
+    "opts": "صمیمی,رسمی,طنز,الهام‌بخش,فروشی",
+    "def": "صمیمی"
+   },
+   {
+    "k": "len",
+    "label": "طول (کلمه)",
+    "type": "range",
+    "opts": "20,200,10",
+    "def": 60
+   },
+   {
+    "k": "cta",
+    "label": "دعوت به اقدام",
+    "type": "check",
+    "def": true
+   }
+  ]
+ },
+ {
+  "id": "improve",
+  "title": "بهبود پرامپت",
+  "icon": "🪄",
+  "ai": "improve",
+  "cat": "هوش مصنوعی",
+  "inputs": [
+   {
+    "k": "text",
+    "label": "پرامپت خام شما",
+    "type": "long",
+    "req": true
+   },
+   {
+    "k": "target",
+    "label": "برای",
+    "type": "select",
+    "opts": "عمومی,ChatGPT,Claude,Midjourney,تولید ویدیو",
+    "def": "عمومی"
+   },
+   {
+    "k": "lang",
+    "label": "زبان خروجی",
+    "type": "select",
+    "opts": "فارسی,انگلیسی",
+    "def": "فارسی"
+   }
+  ]
+ },
+ {
+  "id": "translate",
+  "title": "مترجم",
+  "icon": "🌐",
+  "ai": "translate",
+  "cat": "متن",
+  "inputs": [
+   {
+    "k": "text",
+    "label": "متن",
+    "type": "long",
+    "req": true
+   },
+   {
+    "k": "dir",
+    "label": "جهت",
+    "type": "select",
+    "opts": "انگلیسی به فارسی,فارسی به انگلیسی",
+    "def": "انگلیسی به فارسی"
+   }
+  ]
+ },
+ {
+  "id": "summarize",
+  "title": "خلاصه‌ساز",
+  "icon": "📝",
+  "ai": "summarize",
+  "cat": "متن",
+  "inputs": [
+   {
+    "k": "text",
+    "label": "متن بلند",
+    "type": "long",
+    "req": true
+   },
+   {
+    "k": "style",
+    "label": "قالب",
+    "type": "select",
+    "opts": "سه جمله,نکات کلیدی,یک‌پاراگراف,توییت",
+    "def": "نکات کلیدی"
+   }
+  ]
+ },
+ {
+  "id": "rewrite",
+  "title": "بازنویسی و ویرایش",
+  "icon": "🔁",
+  "ai": "rewrite",
+  "cat": "متن",
+  "inputs": [
+   {
+    "k": "text",
+    "label": "متن",
+    "type": "long",
+    "req": true
+   },
+   {
+    "k": "tone",
+    "label": "لحن",
+    "type": "select",
+    "opts": "رسمی,صمیمی,ساده,ادبی,فروشی",
+    "def": "ساده"
+   }
+  ]
+ },
+ {
+  "id": "titles",
+  "title": "ایده عنوان",
+  "icon": "💡",
+  "ai": "titles",
+  "cat": "تولید محتوا",
+  "inputs": [
+   {
+    "k": "topic",
+    "label": "موضوع",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "kind",
+    "label": "نوع",
+    "type": "select",
+    "opts": "مقاله,ویدیو,محصول,پست,پادکست",
+    "def": "ویدیو"
+   },
+   {
+    "k": "count",
+    "label": "تعداد",
+    "type": "range",
+    "opts": "5,20,1",
+    "def": 10
+   }
+  ]
+ },
+ {
+  "id": "tts",
+  "title": "تبدیل متن به گفتار",
+  "icon": "🔊",
+  "ai": "tts",
+  "cat": "صوت",
+  "inputs": [
+   {
+    "k": "text",
+    "label": "متن (حداکثر ۶۰۰ نویسه)",
+    "type": "long",
+    "req": true
+   },
+   {
+    "k": "voice",
+    "label": "صدا",
+    "type": "select",
+    "opts": "female,male",
+    "def": "female"
+   }
+  ]
+ },
+ {
+  "id": "email",
+  "title": "نامه و ایمیل رسمی",
+  "icon": "✉️",
+  "ai": "email",
+  "cat": "کار و اداری",
+  "inputs": [
+   {
+    "k": "kind",
+    "label": "نوع",
+    "type": "select",
+    "opts": "ایمیل کاری,نامه اداری,درخواست,تشکر,اعتراض",
+    "def": "ایمیل کاری"
+   },
+   {
+    "k": "to",
+    "label": "گیرنده",
+    "type": "text"
+   },
+   {
+    "k": "body",
+    "label": "موضوع و نکات",
+    "type": "long",
+    "req": true
+   },
+   {
+    "k": "tone",
+    "label": "لحن",
+    "type": "select",
+    "opts": "رسمی,صمیمی‌-محترمانه,قاطع",
+    "def": "رسمی"
+   }
+  ]
+ },
+ {
+  "id": "reply",
+  "title": "پاسخ به مشتری و کامنت",
+  "icon": "💬",
+  "ai": "reply",
+  "cat": "کسب‌وکار",
+  "inputs": [
+   {
+    "k": "msg",
+    "label": "پیام دریافتی",
+    "type": "long",
+    "req": true
+   },
+   {
+    "k": "goal",
+    "label": "هدف پاسخ",
+    "type": "select",
+    "opts": "عذرخواهی و حل مشکل,معرفی محصول,تشکر,رد مؤدبانه",
+    "def": "تشکر"
+   }
+  ]
+ },
+ {
+  "id": "bio",
+  "title": "بیو پروفایل",
+  "icon": "🪪",
+  "ai": "bio",
+  "cat": "برندسازی",
+  "inputs": [
+   {
+    "k": "what",
+    "label": "شغل یا موضوع شما",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "platform",
+    "label": "پلتفرم",
+    "type": "select",
+    "opts": "اینستاگرام,ایتا,لینکدین,توییتر/X",
+    "def": "اینستاگرام"
+   },
+   {
+    "k": "tone",
+    "label": "لحن",
+    "type": "select",
+    "opts": "حرفه‌ای,صمیمی,خلاق",
+    "def": "حرفه‌ای"
+   }
+  ]
+ }
+]

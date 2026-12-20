@@ -1,0 +1,406 @@
+[
+ {
+  "id": "research-html",
+  "title": "تحقیق جامع در فایل HTML فارسی",
+  "cat": "research",
+  "tool": "ChatGPT / Claude",
+  "type": "فایل HTML",
+  "featured": true,
+  "tags": [
+   "تحقیق",
+   "HTML",
+   "فارسی"
+  ],
+  "desc": "نتیجه تحقیق را در یک صفحه زیبا، راست‌به‌چپ و با فونت وزیر تحویل بگیرید.",
+  "text": "درباره‌ی «{{topic}}» برای مخاطب «{{audience}}» تحقیق {{depth}} انجام بده. بخش‌ها: {{sections}}. حدود {{count}} بخش اصلی داشته باشد. {{src}}\nخروجی را فقط به‌صورت یک فایل HTML کامل و مستقل تحویل بده: dir=rtl و lang=fa، فونت Vazirmatn، رنگ اصلی {{color}}، فهرست مطالب کلیک‌پذیر، تیترهای مرتب، جدول و کادر نکته‌های کلیدی، واکنش‌گرا برای موبایل و چاپ.",
+  "form": [
+   {
+    "k": "topic",
+    "label": "موضوع تحقیق",
+    "type": "text",
+    "req": true,
+    "help": "مثلاً اثر خواب بر حافظه"
+   },
+   {
+    "k": "audience",
+    "label": "مخاطب",
+    "type": "select",
+    "opts": "عموم مردم,دانشجو,متخصص,مدیر",
+    "def": "عموم مردم"
+   },
+   {
+    "k": "depth",
+    "label": "عمق تحقیق",
+    "type": "select",
+    "opts": "مقدماتی,متوسط,عمیق و تخصصی",
+    "def": "متوسط"
+   },
+   {
+    "k": "sections",
+    "label": "بخش‌های دلخواه",
+    "type": "multi",
+    "opts": "مقدمه,تاریخچه,آمار و ارقام,مقایسه,مطالعه موردی,جمع‌بندی"
+   },
+   {
+    "k": "count",
+    "label": "تعداد بخش اصلی",
+    "type": "range",
+    "opts": "3,12,1",
+    "def": 6
+   },
+   {
+    "k": "src",
+    "label": "منابع",
+    "type": "check",
+    "def": true
+   },
+   {
+    "k": "color",
+    "label": "رنگ اصلی صفحه",
+    "type": "color",
+    "def": "#0f9d8a"
+   }
+  ],
+  "images": [],
+  "date": "2026-12-20",
+  "num": 57467687
+ },
+ {
+  "id": "pdf-report",
+  "title": "گزارش حرفه‌ای آماده PDF",
+  "cat": "pdf",
+  "tool": "ChatGPT / Claude",
+  "type": "فایل PDF",
+  "tags": [
+   "گزارش",
+   "PDF"
+  ],
+  "desc": "گزارشی منسجم با ساختار رسمی که مستقیم به PDF تبدیل می‌شود.",
+  "text": "یک گزارش {{style}} درباره‌ی «{{topic}}» در حدود {{pages}} صفحه بنویس. ساختار: صفحه عنوان، چکیده مدیریتی، فهرست، بدنه با تیتر شماره‌دار، نتیجه‌گیری و پیشنهادها. خروجی را به‌صورت فایل PDF راست‌به‌چپ با فونت فارسی خوانا بساز و لینک دانلود بده.",
+  "form": [
+   {
+    "k": "topic",
+    "label": "موضوع گزارش",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "style",
+    "label": "سبک",
+    "type": "select",
+    "opts": "رسمی اداری,علمی-پژوهشی,بازاریابی,آموزشی",
+    "def": "رسمی اداری"
+   },
+   {
+    "k": "pages",
+    "label": "تعداد صفحه",
+    "type": "range",
+    "opts": "2,40,1",
+    "def": 8
+   }
+  ],
+  "images": [],
+  "date": "2026-12-20",
+  "num": 38120945
+ },
+ {
+  "id": "ppt-maker",
+  "title": "ساخت پاورپوینت کامل",
+  "cat": "ppt",
+  "tool": "ChatGPT / Claude",
+  "type": "فایل PPTX",
+  "featured": true,
+  "tags": [
+   "ارائه",
+   "پاورپوینت"
+  ],
+  "desc": "ساختار اسلاید، متن مختصر و یادداشت سخنران، آماده تحویل به‌صورت فایل.",
+  "text": "یک پاورپوینت {{n}} اسلایدی درباره‌ی «{{topic}}» برای «{{audience}}» با لحن {{tone}} بساز. هر اسلاید حداکثر ۴ جمله کوتاه، رنگ اصلی {{color}}، {{notes}} خروجی را به‌صورت فایل PPTX با طراحی تمیز و راست‌به‌چپ تحویل بده.",
+  "form": [
+   {
+    "k": "topic",
+    "label": "موضوع",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "n",
+    "label": "تعداد اسلاید",
+    "type": "range",
+    "opts": "5,30,1",
+    "def": 10
+   },
+   {
+    "k": "audience",
+    "label": "مخاطب",
+    "type": "text",
+    "def": "عمومی"
+   },
+   {
+    "k": "tone",
+    "label": "لحن",
+    "type": "select",
+    "opts": "رسمی,الهام‌بخش,ساده و دوستانه",
+    "def": "رسمی"
+   },
+   {
+    "k": "color",
+    "label": "رنگ اصلی",
+    "type": "color",
+    "def": "#f26a1b"
+   },
+   {
+    "k": "notes",
+    "label": "یادداشت سخنران دارد",
+    "type": "check",
+    "def": true
+   }
+  ],
+  "images": [],
+  "date": "2026-12-20",
+  "num": 62915408
+ },
+ {
+  "id": "daily-plan",
+  "title": "برنامه روزانه هوشمند",
+  "cat": "prod",
+  "tool": "ChatGPT / Claude",
+  "type": "جدول",
+  "tags": [
+   "برنامه‌ریزی",
+   "بهره‌وری"
+  ],
+  "desc": "برنامه ساعت‌به‌ساعت متناسب با انرژی و هدف‌های شما.",
+  "text": "برای من برنامه‌ی یک روز بنویس. ساعت بیداری {{wake}}، تمرکز عمیق {{focus}} ساعت، نوع انرژی من {{chrono}}. هدف‌ها: {{goals}}. {{breaks}} خروجی را جدول ساعت‌به‌ساعت (ساعت، کار، مدت، نکته) بده و در پایان سه توصیه برای پایبندی بنویس.",
+  "form": [
+   {
+    "k": "wake",
+    "label": "ساعت بیداری",
+    "type": "text",
+    "def": "06:30"
+   },
+   {
+    "k": "focus",
+    "label": "ساعت تمرکز عمیق",
+    "type": "range",
+    "opts": "1,10,0.5",
+    "def": 4
+   },
+   {
+    "k": "chrono",
+    "label": "انرژی",
+    "type": "select",
+    "opts": "صبح‌کار,شب‌کار,متعادل",
+    "def": "متعادل"
+   },
+   {
+    "k": "goals",
+    "label": "هدف‌های امروز",
+    "type": "long",
+    "req": true
+   },
+   {
+    "k": "breaks",
+    "label": "استراحت‌های کوتاه و ورزش داشته باشد",
+    "type": "check",
+    "def": true
+   }
+  ],
+  "images": [],
+  "date": "2026-12-20",
+  "num": 19473826
+ },
+ {
+  "id": "video-script",
+  "title": "فیلمنامه و پرامپت ساخت ویدیو",
+  "cat": "media",
+  "tool": "Sora / Veo / Runway",
+  "type": "ویدیو",
+  "tags": [
+   "ویدیو",
+   "فیلمنامه"
+  ],
+  "desc": "ایده‌ات را به صحنه‌های آماده برای ابزار ساخت ویدیو تبدیل کن.",
+  "text": "ایده‌ی «{{idea}}» را برای {{platform}} به ویدیوی {{dur}} ثانیه‌ای با سبک {{style}} تبدیل کن. {{scenes}} صحنه بساز؛ برای هر صحنه: توضیح تصویر، حرکت دوربین، نور، متن گوینده و یک پرامپت انگلیسی آماده‌ی ابزار ساخت ویدیو بنویس.",
+  "form": [
+   {
+    "k": "idea",
+    "label": "ایده",
+    "type": "long",
+    "req": true
+   },
+   {
+    "k": "platform",
+    "label": "پلتفرم",
+    "type": "select",
+    "opts": "اینستاگرام ریلز,یوتیوب,آپارات,تبلیغ تلویزیونی",
+    "def": "اینستاگرام ریلز"
+   },
+   {
+    "k": "dur",
+    "label": "مدت (ثانیه)",
+    "type": "range",
+    "opts": "10,180,5",
+    "def": 30
+   },
+   {
+    "k": "scenes",
+    "label": "تعداد صحنه",
+    "type": "range",
+    "opts": "2,12,1",
+    "def": 5
+   },
+   {
+    "k": "style",
+    "label": "سبک",
+    "type": "select",
+    "opts": "سینمایی,انیمیشن,مستند,مینیمال",
+    "def": "سینمایی"
+   }
+  ],
+  "images": [],
+  "date": "2026-12-20",
+  "num": 84026153
+ },
+ {
+  "id": "code-debug",
+  "title": "اشکال‌یابی و اصلاح کد",
+  "cat": "code",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [
+   "برنامه‌نویسی",
+   "دیباگ"
+  ],
+  "desc": "علت خطا را پیدا می‌کند، کد اصلاح‌شده می‌دهد و توضیح می‌دهد چرا.",
+  "text": "زبان/فناوری: {{lang}}. هدف برنامه: {{goal}}\nخطا:\n{{err}}\nکد:\n{{code}}\nابتدا علت ریشه‌ای را در ۳ جمله بگو، بعد کد اصلاح‌شده‌ی کامل بده، سپس تغییرها را فهرست کن و در پایان یک تست ساده برای اطمینان پیشنهاد بده.",
+  "form": [
+   {
+    "k": "lang",
+    "label": "زبان",
+    "type": "select",
+    "opts": "JavaScript,Python,PHP,C#,Java,HTML/CSS,Kotlin,Dart",
+    "def": "JavaScript"
+   },
+   {
+    "k": "goal",
+    "label": "برنامه قرار است چه کند؟",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "err",
+    "label": "متن خطا",
+    "type": "long"
+   },
+   {
+    "k": "code",
+    "label": "کد",
+    "type": "long",
+    "req": true
+   }
+  ],
+  "images": [],
+  "date": "2026-12-20",
+  "num": 45718392
+ },
+ {
+  "id": "portrait",
+  "title": "پرتره سینمایی (تولید تصویر)",
+  "cat": "photo",
+  "tool": "Midjourney / DALL·E",
+  "type": "تصویر",
+  "tags": [
+   "عکاسی",
+   "پرتره"
+  ],
+  "desc": "پرامپت انگلیسی دقیق برای پرتره با نور و لنز انتخابی.",
+  "text": "Cinematic portrait of {{subject}}, {{light}} lighting, shot on {{lens}}, mood: {{mood}}, dominant color {{color}}, photorealism {{real}}%, aspect ratio {{ar}}, shallow depth of field, film grain, ultra detailed",
+  "form": [
+   {
+    "k": "subject",
+    "label": "سوژه (انگلیسی)",
+    "type": "text",
+    "req": true,
+    "help": "مثلاً an old fisherman"
+   },
+   {
+    "k": "light",
+    "label": "نور",
+    "type": "select",
+    "opts": "golden hour,soft window,neon,studio rim",
+    "def": "golden hour"
+   },
+   {
+    "k": "lens",
+    "label": "لنز",
+    "type": "select",
+    "opts": "85mm f/1.4,50mm f/1.8,35mm,macro",
+    "def": "85mm f/1.4"
+   },
+   {
+    "k": "mood",
+    "label": "حال‌وهوا",
+    "type": "multi",
+    "opts": "dramatic,calm,nostalgic,mysterious"
+   },
+   {
+    "k": "color",
+    "label": "رنگ غالب",
+    "type": "color",
+    "def": "#c9772b"
+   },
+   {
+    "k": "real",
+    "label": "میزان واقع‌گرایی",
+    "type": "range",
+    "opts": "10,100,5",
+    "def": 80
+   },
+   {
+    "k": "ar",
+    "label": "نسبت تصویر",
+    "type": "select",
+    "opts": "--ar 1:1,--ar 4:5,--ar 16:9,--ar 9:16",
+    "def": "--ar 4:5"
+   }
+  ],
+  "images": [],
+  "date": "2026-12-20",
+  "num": 70358214
+ },
+ {
+  "id": "image-tool",
+  "title": "تنظیم تصویر با ابزار (خروجی JSON)",
+  "cat": "design",
+  "tool": "ابزار داخلی + ChatGPT",
+  "type": "ابزار",
+  "apply": "lab",
+  "featured": true,
+  "tags": [
+   "ابزار",
+   "ویرایش تصویر"
+  ],
+  "desc": "هوش مصنوعی فقط اعداد تنظیمات را می‌دهد و ابزار برنامه روی عکس اعمال می‌کند.",
+  "text": "تو متخصص رنگ‌بندی تصویر هستی. حالت دلخواه: «{{look}}» با شدت {{power}} از ۱۰۰. فقط یک JSON معتبر و بدون توضیح برگردان با کلیدهای brightness(0-200)، contrast(0-200)، saturate(0-300)، hue(0-360)، blur(0-10)، grayscale(0-100)، sepia(0-100). مثال: {\"contrast\":120,\"brightness\":55}",
+  "form": [
+   {
+    "k": "look",
+    "label": "حالت دلخواه",
+    "type": "long",
+    "req": true,
+    "help": "مثلاً سینمایی گرم و کمی تیره"
+   },
+   {
+    "k": "power",
+    "label": "شدت اثر",
+    "type": "range",
+    "opts": "10,100,5",
+    "def": 60
+   }
+  ],
+  "images": [],
+  "date": "2026-12-20",
+  "num": 26849071
+ }
+]

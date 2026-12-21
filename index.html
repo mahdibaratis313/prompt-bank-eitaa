@@ -13,7 +13,7 @@ body{font:15px/1.8 Vazirmatn,Tahoma,sans-serif;color:var(--tx);background:linear
 header{position:fixed;inset:0 0 auto;z-index:5;display:flex;align-items:center;gap:10px;padding:calc(8px + var(--sat)) 14px 8px;background:var(--gl);backdrop-filter:blur(16px);border-bottom:1px solid var(--bd)}
 header b{font-size:18px;font-weight:800;flex:1}
 nav{position:fixed;inset:auto 0 0;z-index:5;display:flex;justify-content:space-around;padding:6px 4px calc(6px + var(--sab));background:var(--gl);backdrop-filter:blur(16px);border-top:1px solid var(--bd)}
-nav a{flex:1;text-align:center;color:var(--mu);text-decoration:none;font-size:11px}nav a span{display:block;font-size:20px}nav a.on{color:var(--ac);font-weight:600}
+nav a{flex:1;min-width:0;text-align:center;color:var(--mu);text-decoration:none;font-size:11px;white-space:nowrap}nav a[data-r=prompts]{display:block!important;visibility:visible!important;opacity:1!important}nav a span{display:block;font-size:20px}nav a span{display:block;font-size:20px}nav a.on{color:var(--ac);font-weight:600}
 main{max-width:980px;margin:auto}
 .g{background:var(--gl);backdrop-filter:blur(14px);border:1px solid var(--bd);border-radius:16px;padding:14px;margin:10px 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
@@ -125,6 +125,7 @@ $('#v').innerHTML=`<div class=hero><h2>ابزارهای هوش مصنوعی و �
 <div class=rail><div class="cc ${S.cat?'':'on'}" onclick="S.cat='';home()"><i>${ic('grid')}</i>همه</div>${D.categories.map(c=>`<div class="cc ${S.cat==c.id?'on':''}" onclick="S.cat='${c.id}';home()"><i>${ic(c.icon||'folder')}</i>${esc(c.name)}</div>`).join('')}</div>
 ${D.tools.length?`<div class=sh><h3>ابزارهای هوش مصنوعی</h3><a href="#/tools" class=mu>مشاهده همه ←</a></div><div class=grid>${D.tools.slice(0,4).map(t=>`<a class=card href="#/t/${t.id}"><div class=ph>${ic(t.icon||'tool')}</div><h3>${esc(t.title)}</h3><p>${esc(t.cat||'ابزار هوشمند')}</p></a>`).join('')}</div>`:''}
 ${ad?`<section class=ad-wrap aria-label="تبلیغ"><div class=ad-head><span class=ad-tag>تبلیغ</span><span class=mu>محتوای حمایت‌شده</span></div><a class=ad-banner href="${esc(ad.url||'#')}" onclick="adGo('${ad.id}',event)">${ad.img?`<img src="${esc(ad.img)}" alt="${esc(ad.title)}" loading=lazy onerror="this.remove();this.closest('.ad-banner').classList.add('ad-no-image')">`:''}</a><div class=ad-meta><div><b>${esc(ad.title)}</b><span class=mu>${esc(ad.desc||'').slice(0,90)}</span></div><a class=ad-open href="${esc(ad.url||'#')}" onclick="adGo('${ad.id}',event)">بازکردن ↗</a></div></section>`:''}
+
 <div class=sh><h3>پرامپت‌های منتخب</h3><a href="#/prompts" class=mu>مشاهده همه ←</a></div><div class=grid id=homePrompts></div>`;
 homePromptRender();adView(ad)}
 function homePromptRender(){const e=$('#homePrompts');if(!e)return;const a=filt().slice(0,4);e.innerHTML=a.length?a.map(card).join(''):'<p class=mu>پرامپتی با این مشخصات پیدا نشد.</p>'}

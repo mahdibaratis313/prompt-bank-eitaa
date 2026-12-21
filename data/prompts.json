@@ -1910,38 +1910,6 @@
   "featured": false
  },
  {
-  "id": "n40966604",
-  "num": 40966604,
-  "title": "عکس طبیعت و منظره",
-  "cat": "photo",
-  "tool": "ChatGPT / Midjourney",
-  "type": "متن",
-  "tags": [],
-  "desc": "عکس طبیعت و منظره؛ فرم را پر کنید و کپی کنید.",
-  "text": "Landscape photo of {{place}}, {{weather}}, long exposure, foreground interest, wide dynamic range, 24mm lens",
-  "form": [
-   {
-    "k": "place",
-    "label": "مکان",
-    "type": "text",
-    "req": true
-   },
-   {
-    "k": "weather",
-    "label": "هوا",
-    "type": "select",
-    "opts": "misty morning,dramatic storm,clear sunset",
-    "def": "misty morning"
-   }
-  ],
-  "images": [
-   "https://images.unsplash.com/photo-1748499429963-85c58cb2b95e?auto=format&fit=crop&fm=jpg&q=80&w=1200",
-   "img/c-40966604.svg"
-  ],
-  "date": "2026-12-21",
-  "featured": false
- },
- {
   "id": "n32285071",
   "num": 32285071,
   "title": "طراحی بنر شبکه اجتماعی",
@@ -1973,6 +1941,38 @@
   ],
   "images": [
    "img/c-32285071.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n40966604",
+  "num": 40966604,
+  "title": "عکس طبیعت و منظره",
+  "cat": "photo",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "عکس طبیعت و منظره؛ فرم را پر کنید و کپی کنید.",
+  "text": "Landscape photo of {{place}}, {{weather}}, long exposure, foreground interest, wide dynamic range, 24mm lens",
+  "form": [
+   {
+    "k": "place",
+    "label": "مکان",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "weather",
+    "label": "هوا",
+    "type": "select",
+    "opts": "misty morning,dramatic storm,clear sunset",
+    "def": "misty morning"
+   }
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1748499429963-85c58cb2b95e?auto=format&fit=crop&fm=jpg&q=80&w=1200",
+   "img/c-40966604.svg"
   ],
   "date": "2026-12-21",
   "featured": false

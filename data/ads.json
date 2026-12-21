@@ -1,10 +1,10 @@
 [
- {
-  "id": "mxwyguflqqo",
-  "title": "برنامک کیش و مات(شطرنج آنلاین)",
-  "desc": "کیش و مات(شطرنج آنلاین)",
-  "img": "../prompt-bank-eitaa/img/ad-chess.svg",
-  "url": "http://eitaa.com/birthday_app/chess",
-  "active": true
- }
+  {
+    "id": "mxwyguflqqo",
+    "title": "برنامک کیش و مات(شطرنج آنلاین)",
+    "desc": "کیش و مات(شطرنج آنلاین)",
+    "img": "https://mahdibaratis313.github.io/prompt-bank-eitaa/img/ad-chess.svg",
+    "url": "http://eitaa.com/birthday_app/chess",
+    "active": true
+  }
 ]

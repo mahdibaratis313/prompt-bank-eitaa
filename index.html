@@ -111,7 +111,8 @@ function formBox(fs,tpl){return`<div class=g oninput="runF(1)" onchange="runF(1)
 let FC;const runF=q=>{const v=fv(FC.fs),m=missing(FC.fs,v);if(m)return q||toast('«'+m.label+'» الزامی است');const o=fill(FC.tpl,v);$('#out').innerHTML=`<pre>${esc(o)}</pre><button onclick="copy(FC.o)">کپی خروجی</button>`;FC.o=o};
 /* state */
 const S={q:'',cat:'',tool:'',sort:'new'};
-const card=p=>`<a class=card href="#/p/${p.id}">${p.images?.[0]?`<img loading=lazy src="${esc(p.images[0])}" alt="">`:`<div class=ph>${ic(cat(p.cat).icon||'spark')}</div>`}<h3>${esc(p.title)}</h3><p>${esc((p.desc||p.text).slice(0,90))}</p>${p.featured?'<i class=bd>منتخب</i>':''}</a>`;
+const imageTag=(p,loading='')=>{const src=p.images?.[0],fallback=p.images?.[1];return src?`<img ${loading} src="${esc(src)}" data-fallback="${esc(fallback||'')}" alt="" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.dataset.fallback=''}else{this.remove()}">`:''};
+const card=p=>`<a class=card href="#/p/${p.id}">${p.images?.[0]?imageTag(p,'loading=lazy'):`<div class=ph>${ic(cat(p.cat).icon||'spark')}</div>`}<h3>${esc(p.title)}</h3><p>${esc((p.desc||p.text).slice(0,90))}</p>${p.featured?'<i class=bd>منتخب</i>':''}</a>`;
 const favs=()=>LS.g('fav',[]);
 function filt(){let a=D.prompts.slice();const q=norm(S.q);
 if(q)a=a.filter(p=>norm([p.title,p.text,p.desc,(p.tags||[]).join(' '),p.tool,p.num].join(' ')).includes(q));
@@ -129,7 +130,7 @@ function detail(id){const p=D.prompts.find(x=>x.id==id||String(x.num)==String(id
 const h=LS.g('hist',[]).filter(x=>x!=id);h.unshift(id);LS.s('hist',h.slice(0,50));const st=LS.g('st',{});st[id]=st[id]||{v:0,c:0};st[id].v++;LS.s('st',st);
 const isF=favs().includes(id),mine=LS.g('mine',{})[id],rel=D.prompts.filter(x=>x.id!=id&&(x.cat==p.cat||(x.tags||[]).some(t=>(p.tags||[]).includes(t)))).slice(0,4);
 FC={fs:p.form||[],tpl:p.text};
-$('#v').innerHTML=`<div class=g>${p.images?.length?`<div class=im>${p.images.map(u=>`<img src="${esc(u)}" alt="">`).join('')}</div>`:''}
+$('#v').innerHTML=`<div class=g>${p.images?.length?`<div class=im>${imageTag(p)}</div>`:''}
 <h2>${esc(p.title)}</h2><div class=mu>${esc(cat(p.cat).name||'')} ${p.tool?'• '+esc(p.tool):''} ${p.type?'• '+esc(p.type):''} • ${esc(p.date||'')} • شماره <b>${esc(p.num||'—')}</b></div><p>${esc(p.desc)}</p>
 <details><summary>مشاهده متن کامل پرامپت</summary><pre id=pt>${esc(p.text)}</pre></details>
 <button onclick="doCopy('${id}')">کپی پرامپت</button><button class=s onclick="shareP('${id}')">اشتراک‌گذاری</button><button class=s onclick="copy(shareTx('${id}'))">کپی پیام کامل</button>${p.apply?`<a class=btn href="#/${p.apply}"> باز کردن ابزار</a>`:''}<button class=s onclick="tf('${id}')">${isF?' حذف از علاقه‌مندی':' علاقه‌مندی'}</button>

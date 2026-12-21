@@ -11,3 +11,8 @@ AI_LIMIT = "20"
 [[kv_namespaces]]
 binding = "KV"
 id = "PUT_KV_ID_HERE"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "prompt-bank-db"
+database_id = "PUT_D1_ID_HERE"

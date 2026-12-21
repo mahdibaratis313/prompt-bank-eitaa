@@ -1580,5 +1580,714 @@
   ],
   "date": "2026-12-21",
   "featured": false
+ },
+ {
+  "id": "n61139731",
+  "num": 61139731,
+  "title": "عکس نوزاد و خانوادگی",
+  "cat": "photo",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "عکس نوزاد و خانوادگی؛ فرم را پر کنید و کپی کنید.",
+  "text": "Soft newborn photography of {{subject}}, {{props}}, warm pastel tones, safe studio setup, shallow depth of field, gentle window light",
+  "form": [
+   {
+    "k": "subject",
+    "label": "سوژه (انگلیسی)",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "props",
+    "label": "المان‌ها",
+    "type": "select",
+    "opts": "knit blanket,flowers,wooden bed",
+    "def": "knit blanket"
+   }
+  ],
+  "images": [
+   "img/c-61139731.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n54590455",
+  "num": 54590455,
+  "title": "عکس معماری و ساختمان",
+  "cat": "photo",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "عکس معماری و ساختمان؛ فرم را پر کنید و کپی کنید.",
+  "text": "Architectural photograph of {{building}}, {{time}}, symmetrical composition, tilt-shift lens, clean lines, ultra sharp, no people",
+  "form": [
+   {
+    "k": "building",
+    "label": "ساختمان",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "time",
+    "label": "زمان",
+    "type": "select",
+    "opts": "blue hour,golden hour,midday",
+    "def": "blue hour"
+   }
+  ],
+  "images": [
+   "img/c-54590455.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n40966604",
+  "num": 40966604,
+  "title": "عکس طبیعت و منظره",
+  "cat": "photo",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "عکس طبیعت و منظره؛ فرم را پر کنید و کپی کنید.",
+  "text": "Landscape photo of {{place}}, {{weather}}, long exposure, foreground interest, wide dynamic range, 24mm lens",
+  "form": [
+   {
+    "k": "place",
+    "label": "مکان",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "weather",
+    "label": "هوا",
+    "type": "select",
+    "opts": "misty morning,dramatic storm,clear sunset",
+    "def": "misty morning"
+   }
+  ],
+  "images": [
+   "img/c-40966604.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n32285071",
+  "num": 32285071,
+  "title": "طراحی بنر شبکه اجتماعی",
+  "cat": "design",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "طراحی بنر شبکه اجتماعی؛ فرم را پر کنید و کپی کنید.",
+  "text": "Design a {{size}} social media banner for {{offer}}, bold headline, main color {{color}}, one focal visual, clear call to action, safe margins",
+  "form": [
+   {
+    "k": "offer",
+    "label": "پیشنهاد",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "size",
+    "label": "اندازه",
+    "type": "select",
+    "opts": "1080x1080,1080x1920,1200x628",
+    "def": "1080x1080"
+   },
+   {
+    "k": "color",
+    "label": "رنگ",
+    "type": "color"
+   }
+  ],
+  "images": [
+   "img/c-32285071.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n61758346",
+  "num": 61758346,
+  "title": "طراحی رابط اپلیکیشن (UI)",
+  "cat": "design",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "طراحی رابط اپلیکیشن (UI)؛ فرم را پر کنید و کپی کنید.",
+  "text": "Mobile app UI design for {{app}}: {{screen}} screen, {{style}} style, 8pt grid, accessible contrast, component list and hex palette",
+  "form": [
+   {
+    "k": "app",
+    "label": "اپلیکیشن",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "screen",
+    "label": "صفحه",
+    "type": "select",
+    "opts": "home,login,checkout,profile",
+    "def": "home"
+   },
+   {
+    "k": "style",
+    "label": "سبک",
+    "type": "select",
+    "opts": "glassmorphism,minimal,dark mode",
+    "def": "glassmorphism"
+   }
+  ],
+  "images": [
+   "img/c-61758346.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n87569662",
+  "num": 87569662,
+  "title": "استیکر و ایموجی سفارشی",
+  "cat": "illus",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "استیکر و ایموجی سفارشی؛ فرم را پر کنید و کپی کنید.",
+  "text": "Sticker sheet of {{n}} expressions of {{character}}, {{style}}, thick white outline, transparent background, consistent proportions",
+  "form": [
+   {
+    "k": "character",
+    "label": "شخصیت",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "n",
+    "label": "تعداد",
+    "type": "range",
+    "opts": "4,16,2",
+    "def": 8
+   },
+   {
+    "k": "style",
+    "label": "سبک",
+    "type": "select",
+    "opts": "cute chibi,flat,hand-drawn",
+    "def": "cute chibi"
+   }
+  ],
+  "images": [
+   "img/c-87569662.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n48045055",
+  "num": 48045055,
+  "title": "کانسپت آرت صحنه",
+  "cat": "illus",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "کانسپت آرت صحنه؛ فرم را پر کنید و کپی کنید.",
+  "text": "Concept art of {{scene}}, {{genre}} genre, epic scale, cinematic lighting, detailed environment design, painterly style",
+  "form": [
+   {
+    "k": "scene",
+    "label": "صحنه (انگلیسی)",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "genre",
+    "label": "ژانر",
+    "type": "select",
+    "opts": "fantasy,sci-fi,post-apocalyptic",
+    "def": "fantasy"
+   }
+  ],
+  "images": [
+   "img/c-48045055.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n84230386",
+  "num": 84230386,
+  "title": "کلیپ ریلز با قلاب قوی",
+  "cat": "media",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "کلیپ ریلز با قلاب قوی؛ فرم را پر کنید و کپی کنید.",
+  "text": "Write a {{sec}}-second Reels script about {{topic}}: a 2-second hook, quick cuts list, caption text, audio suggestion, CTA. Add an English prompt per shot.",
+  "form": [
+   {
+    "k": "topic",
+    "label": "موضوع",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "sec",
+    "label": "مدت (ثانیه)",
+    "type": "range",
+    "opts": "10,45,5",
+    "def": 20
+   }
+  ],
+  "images": [
+   "img/c-84230386.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n47149616",
+  "num": 47149616,
+  "title": "تبدیل عکس به ویدیو",
+  "cat": "media",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "تبدیل عکس به ویدیو؛ فرم را پر کنید و کپی کنید.",
+  "text": "Animate this still image: {{subject}}. Camera: {{move}}, subtle natural motion, {{sec}} seconds, keep composition, no distortion, cinematic color grade",
+  "form": [
+   {
+    "k": "subject",
+    "label": "توضیح تصویر",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "move",
+    "label": "حرکت دوربین",
+    "type": "select",
+    "opts": "slow zoom in,pan left,orbit,dolly out",
+    "def": "slow zoom in"
+   },
+   {
+    "k": "sec",
+    "label": "مدت",
+    "type": "range",
+    "opts": "3,10,1",
+    "def": 5
+   }
+  ],
+  "images": [
+   "img/c-47149616.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n61478412",
+  "num": 61478412,
+  "title": "ویدیوی محصول ۳۶۰ درجه",
+  "cat": "media",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "ویدیوی محصول ۳۶۰ درجه؛ فرم را پر کنید و کپی کنید.",
+  "text": "Rotating product showcase video of {{product}} on a {{surface}}, smooth 360 turntable, studio lighting, reflections, 6 seconds, seamless loop",
+  "form": [
+   {
+    "k": "product",
+    "label": "محصول",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "surface",
+    "label": "سطح",
+    "type": "select",
+    "opts": "glossy black,white sweep,marble",
+    "def": "glossy black"
+   }
+  ],
+  "images": [
+   "img/c-61478412.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n87366851",
+  "num": 87366851,
+  "title": "انیمیشن توضیحی (Explainer)",
+  "cat": "media",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "انیمیشن توضیحی (Explainer)؛ فرم را پر کنید و کپی کنید.",
+  "text": "Storyboard for a {{min}}-minute explainer animation about {{topic}}: character, problem, solution, 8 scenes with narration and visuals, flat 2D motion graphics style",
+  "form": [
+   {
+    "k": "topic",
+    "label": "موضوع",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "min",
+    "label": "دقیقه",
+    "type": "range",
+    "opts": "1,5,1",
+    "def": 2
+   }
+  ],
+  "images": [
+   "img/c-87366851.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n11252010",
+  "num": 11252010,
+  "title": "سناریوی پادکست چندنفره",
+  "cat": "audio",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "سناریوی پادکست چندنفره؛ فرم را پر کنید و کپی کنید.",
+  "text": "سناریوی گفت‌وگوی {{n}} نفره برای پادکست درباره «{{topic}}» بنویس با نقش‌ها، سؤال‌های جذاب و جمع‌بندی. مدت: {{min}} دقیقه.",
+  "form": [
+   {
+    "k": "topic",
+    "label": "موضوع",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "n",
+    "label": "تعداد نفر",
+    "type": "range",
+    "opts": "2,4,1",
+    "def": 2
+   },
+   {
+    "k": "min",
+    "label": "دقیقه",
+    "type": "range",
+    "opts": "5,30,1",
+    "def": 10
+   }
+  ],
+  "images": [
+   "img/c-11252010.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n43429716",
+  "num": 43429716,
+  "title": "بازنویسی متن برای تبدیل به صدا",
+  "cat": "audio",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "بازنویسی متن برای تبدیل به صدا؛ فرم را پر کنید و کپی کنید.",
+  "text": "متن زیر را برای خوانده‌شدن با گوینده بازنویسی کن: جمله‌های کوتاه، بدون علامت‌های اضافه، با مکث‌های طبیعی و کلمه‌های دشوار با حروف ساده.\n{{text}}",
+  "form": [
+   {
+    "k": "text",
+    "label": "متن",
+    "type": "long",
+    "req": true
+   }
+  ],
+  "images": [
+   "img/c-43429716.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n98795894",
+  "num": 98795894,
+  "title": "جینگل و شعار صوتی",
+  "cat": "audio",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "جینگل و شعار صوتی؛ فرم را پر کنید و کپی کنید.",
+  "text": "Write a {{sec}}-second audio jingle for {{brand}}: lyrics (max 2 lines), genre {{genre}}, tempo, instruments, final sonic logo. Output an English prompt for a music model.",
+  "form": [
+   {
+    "k": "brand",
+    "label": "برند",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "sec",
+    "label": "مدت",
+    "type": "range",
+    "opts": "5,30,1",
+    "def": 10
+   },
+   {
+    "k": "genre",
+    "label": "ژانر",
+    "type": "select",
+    "opts": "pop,lofi,orchestral,electronic",
+    "def": "pop"
+   }
+  ],
+  "images": [
+   "img/c-98795894.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n12460710",
+  "num": 12460710,
+  "title": "ارائه آموزشی دانشگاهی",
+  "cat": "ppt",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "ارائه آموزشی دانشگاهی؛ فرم را پر کنید و کپی کنید.",
+  "text": "یک پاورپوینت {{n}} اسلایدی برای تدریس «{{topic}}» به دانشجویان بساز: اهداف یادگیری، مثال، تمرین و منابع. هر اسلاید حداکثر ۴ خط.",
+  "form": [
+   {
+    "k": "topic",
+    "label": "موضوع",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "n",
+    "label": "اسلاید",
+    "type": "range",
+    "opts": "8,25,1",
+    "def": 12
+   }
+  ],
+  "images": [
+   "img/c-12460710.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n68974532",
+  "num": 68974532,
+  "title": "گزارش مالی ساده PDF",
+  "cat": "pdf",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "گزارش مالی ساده PDF؛ فرم را پر کنید و کپی کنید.",
+  "text": "گزارش مالی {{period}} برای «{{biz}}» بنویس: خلاصه، جدول درآمد و هزینه، تحلیل روند، سه پیشنهاد. خروجی PDF راست‌به‌چپ.",
+  "form": [
+   {
+    "k": "biz",
+    "label": "کسب‌وکار",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "period",
+    "label": "دوره",
+    "type": "select",
+    "opts": "ماهانه,فصلی,سالانه",
+    "def": "ماهانه"
+   }
+  ],
+  "images": [
+   "img/c-68974532.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n30810380",
+  "num": 30810380,
+  "title": "وب‌سایت رزومه شخصی",
+  "cat": "html",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "وب‌سایت رزومه شخصی؛ فرم را پر کنید و کپی کنید.",
+  "text": "یک وب‌سایت رزومه تک‌صفحه‌ای HTML برای «{{name}}» ({{job}}) بساز: راست‌به‌چپ، فونت Vazirmatn، رنگ {{color}}، بخش‌های درباره من، مهارت‌ها، پروژه‌ها و تماس.",
+  "form": [
+   {
+    "k": "name",
+    "label": "نام",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "job",
+    "label": "شغل",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "color",
+    "label": "رنگ",
+    "type": "color"
+   }
+  ],
+  "images": [
+   "img/c-30810380.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n30110520",
+  "num": 30110520,
+  "title": "مرور و بهبود کد (Code Review)",
+  "cat": "code",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "مرور و بهبود کد (Code Review)؛ فرم را پر کنید و کپی کنید.",
+  "text": "Review this {{lang}} code as a senior engineer: bugs, security, performance, readability. Give a prioritized list and the improved version.\n{{code}}",
+  "form": [
+   {
+    "k": "lang",
+    "label": "زبان",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "code",
+    "label": "کد",
+    "type": "long",
+    "req": true
+   }
+  ],
+  "images": [
+   "img/c-30110520.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n52799909",
+  "num": 52799909,
+  "title": "تحلیل رقبا",
+  "cat": "research",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "تحلیل رقبا؛ فرم را پر کنید و کپی کنید.",
+  "text": "برای «{{product}}» در بازار {{market}} تحلیل رقبا بنویس: ۵ رقیب اصلی، جدول مقایسه ویژگی و قیمت، شکاف بازار و پیشنهاد تمایز.",
+  "form": [
+   {
+    "k": "product",
+    "label": "محصول",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "market",
+    "label": "بازار",
+    "type": "text"
+   }
+  ],
+  "images": [
+   "img/c-52799909.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n32482916",
+  "num": 32482916,
+  "title": "فلش‌کارت مرور",
+  "cat": "edu",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "فلش‌کارت مرور؛ فرم را پر کنید و کپی کنید.",
+  "text": "از متن زیر {{n}} فلش‌کارت (سؤال و پاسخ کوتاه) بساز، به‌ترتیب اهمیت. در پایان ۳ نکته برای مرور فاصله‌دار بنویس.\n{{text}}",
+  "form": [
+   {
+    "k": "n",
+    "label": "تعداد",
+    "type": "range",
+    "opts": "5,40,1",
+    "def": 15
+   },
+   {
+    "k": "text",
+    "label": "متن",
+    "type": "long",
+    "req": true
+   }
+  ],
+  "images": [
+   "img/c-32482916.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n44562826",
+  "num": 44562826,
+  "title": "مقاله سئو‌شده وبلاگ",
+  "cat": "content",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "مقاله سئو‌شده وبلاگ؛ فرم را پر کنید و کپی کنید.",
+  "text": "یک مقاله سئو‌شده درباره «{{keyword}}» با حدود {{n}} کلمه بنویس: تیتر H1، مقدمه، تیترهای H2، سؤالات متداول، متای توضیح و ۵ کلمه کلیدی مرتبط.",
+  "form": [
+   {
+    "k": "keyword",
+    "label": "کلمه کلیدی",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "n",
+    "label": "کلمه",
+    "type": "range",
+    "opts": "600,2000,100",
+    "def": 1000
+   }
+  ],
+  "images": [
+   "img/c-44562826.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
+ },
+ {
+  "id": "n97866333",
+  "num": 97866333,
+  "title": "صورت‌جلسه از یادداشت‌ها",
+  "cat": "prod",
+  "tool": "ChatGPT / Claude",
+  "type": "متن",
+  "tags": [],
+  "desc": "صورت‌جلسه از یادداشت‌ها؛ فرم را پر کنید و کپی کنید.",
+  "text": "از یادداشت‌های زیر صورت‌جلسه رسمی بساز: تاریخ، حاضران، تصمیم‌ها، اقدام‌ها با مسئول و مهلت.\n{{text}}",
+  "form": [
+   {
+    "k": "text",
+    "label": "یادداشت‌ها",
+    "type": "long",
+    "req": true
+   }
+  ],
+  "images": [
+   "img/c-97866333.svg"
+  ],
+  "date": "2026-12-21",
+  "featured": false
  }
 ]

@@ -787,6 +787,37 @@
   "featured": true
  },
  {
+  "id": "n78161301",
+  "num": 78161301,
+  "title": "شخصیت کارتونی",
+  "cat": "illus",
+  "tool": "ChatGPT / Midjourney",
+  "type": "متن",
+  "tags": [],
+  "desc": "شخصیت کارتونی؛ فرم را پر کنید و کپی کنید.",
+  "text": "Cartoon character of {{who}}, {{style}} illustration style, expressive face, full body, clean outlines, plain background",
+  "form": [
+   {
+    "k": "who",
+    "label": "شخصیت",
+    "type": "text",
+    "req": true
+   },
+   {
+    "k": "style",
+    "label": "سبک",
+    "type": "select",
+    "opts": "flat vector,3D Pixar-like,watercolor,anime",
+    "def": "flat vector"
+   }
+  ],
+  "images": [
+   "img/c-78161301.svg"
+  ],
+  "date": "2026-12-20",
+  "featured": false
+ },
+ {
   "id": "n70643907",
   "num": 70643907,
   "title": "پوستر رویداد",
@@ -818,37 +849,6 @@
   ],
   "images": [
    "img/c-70643907.svg"
-  ],
-  "date": "2026-12-20",
-  "featured": false
- },
- {
-  "id": "n78161301",
-  "num": 78161301,
-  "title": "شخصیت کارتونی",
-  "cat": "illus",
-  "tool": "ChatGPT / Midjourney",
-  "type": "متن",
-  "tags": [],
-  "desc": "شخصیت کارتونی؛ فرم را پر کنید و کپی کنید.",
-  "text": "Cartoon character of {{who}}, {{style}} illustration style, expressive face, full body, clean outlines, plain background",
-  "form": [
-   {
-    "k": "who",
-    "label": "شخصیت",
-    "type": "text",
-    "req": true
-   },
-   {
-    "k": "style",
-    "label": "سبک",
-    "type": "select",
-    "opts": "flat vector,3D Pixar-like,watercolor,anime",
-    "def": "flat vector"
-   }
-  ],
-  "images": [
-   "img/c-78161301.svg"
   ],
   "date": "2026-12-20",
   "featured": false

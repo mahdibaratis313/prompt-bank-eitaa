@@ -2,11 +2,11 @@
  {
   "id": "35654242",
   "name": "مهدی",
-  "perms": "*,prompts,categories,ads,tools,announcements,credits,settings"
+  "perms": "credits"
  },
  {
   "id": "63929352",
   "name": "محمد",
-  "perms": "prompts,credits"
+  "perms": "*,credits"
  }
 ]

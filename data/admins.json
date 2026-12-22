@@ -2,7 +2,7 @@
  {
   "id": "35654242",
   "name": "مهدی",
-  "perms": "credits"
+  "perms": "*,prompts,categories,ads,tools,announcements,credits,admins,settings"
  },
  {
   "id": "63929352",
